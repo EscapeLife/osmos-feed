@@ -2,10 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.escapelife.site/osmos-feed/index.html</id>
     <title>escapelife::feed</title>
-    <updated>2026-11-30T05:31:37.516Z</updated>
+    <updated>2026-12-01T13:27:11.478Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://www.escapelife.site/osmos-feed/index.html"/>
     <link rel="self" href="https://www.escapelife.site/osmos-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Cursor 对接 Ace Data Cloud MCP]]></title>
+        <id>https://cuiqingcai.com/3095115.html</id>
+        <link href="https://cuiqingcai.com/3095115.html"/>
+        <updated>2026-11-30T19:18:35.000Z</updated>
+        <summary type="html"><![CDATA[<blockquote>
+  <p>这是一篇总览文章：<strong>把 Ace Data Cloud 提供的多个 MCP Server 一次性接到 Cursor</strong>，让你在写代码间隙可以直接生图、写歌、做视频、搜索网页、压短链，全部在编辑器里完成。</p>
+  <]]></summary>
+        <author>
+            <name>静觅</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[9000 亿美元算力狂飙！翻开 Anthropic 招股书，我看到了 AI 吞噬现实世界的三大信号]]></title>
+        <id>https://codechina.org/2026/11/9000-cny-anthropic-ai</id>
+        <link href="https://codechina.org/2026/11/9000-cny-anthropic-ai"/>
+        <updated>2026-11-30T10:31:04.000Z</updated>
+        <summary type="html"><![CDATA[此文总结自我的视频《揭秘Anthropic的史诗级上市的背后，是财富神话还是人类的未来》。在很多普通网友的印象里，人工智能似乎还停留在“跟 ChatGPT 聊聊天”或者“...]]></summary>
+        <author>
+            <name>CodeChina · Tinyfool</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI Tasks API 接入与使用]]></title>
+        <id>https://cuiqingcai.com/3044054.html</id>
+        <link href="https://cuiqingcai.com/3044054.html"/>
+        <updated>2026-11-30T05:07:34.000Z</updated>
+        <summary type="html"><![CDATA[<p>OpenAI Tasks API 用于查询此前以 <strong>回调模式</strong> 提交到 OpenAI 图片接口的任务结果。当您无法等待同步 HTTP 响应、或希望事后再次查询任务时，请使用本接口。</p>
+<p>回调模式下，<strong>原始的图片接口在受理]]></summary>
+        <author>
+            <name>静觅</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Cloudflare Turnstile 协议识别 API 对接说明]]></title>
         <id>https://cuiqingcai.com/3957536.html</id>
@@ -345,28 +378,6 @@ Gitops 的一些实践经验
         <updated>2026-11-17T05:07:08.000Z</updated>
         <summary type="html"><![CDATA[<blockquote>
   <p>📘 <strong>完整指南</strong>：<a href="https://platform.acedata.cloud/documents/gemini-cli-mcp-all" target="_blank" rel="noopen]]></summary>
-        <author>
-            <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[人像动漫化 API 对接说明]]></title>
-        <id>https://cuiqingcai.com/3885187.html</id>
-        <link href="https://cuiqingcai.com/3885187.html"/>
-        <updated>2026-11-16T19:13:07.000Z</updated>
-        <summary type="html"><![CDATA[<p>本文将介绍一种 人像动漫化 API 对接说明，它可以通过输入一张人脸照片，生成个性化的二次元动漫形象，可用于打造个性头像、趣味活动、特效类应用等场景，提升社交娱乐的体验。</p>
-<h2 id="申请流程"><a href="#申请流程" class="headerlink]]></summary>
-        <author>
-            <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ADSL 代理对接说明]]></title>
-        <id>https://cuiqingcai.com/3798879.html</id>
-        <link href="https://cuiqingcai.com/3798879.html"/>
-        <updated>2026-11-15T19:14:39.000Z</updated>
-        <summary type="html"><![CDATA[<p>在爬虫与反爬虫斗争愈演愈烈的情况下，各大网站和 App 的风控检测越来越强，其中一项就是 IP 封禁。</p>
-<p>为了解决 IP 封禁的困扰，一个有效的方式就是设置代理，设置代理之后，爬虫可以借助代理的 IP 来伪装自己的真实 IP 地址，从而突破反爬虫的限制。</p>]]></summary>
         <author>
             <name>静觅</name>
         </author>

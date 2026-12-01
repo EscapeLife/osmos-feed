@@ -51,6 +51,16 @@
       "siteUrl": "https://codechina.org",
       "articles": [
         {
+          "id": "https://codechina.org/2026/11/9000-cny-anthropic-ai",
+          "author": null,
+          "description": "此文总结自我的视频《揭秘Anthropic的史诗级上市的背后，是财富神话还是人类的未来》。在很多普通网友的印象里，人工智能似乎还停留在“跟 ChatGPT 聊聊天”或者“...",
+          "link": "https://codechina.org/2026/11/9000-cny-anthropic-ai",
+          "publishedOn": "2026-11-30T10:31:04.000Z",
+          "wordCount": 298,
+          "title": "9000 亿美元算力狂飙！翻开 Anthropic 招股书，我看到了 AI 吞噬现实世界的三大信号",
+          "imageUrl": "https://codechina.org/storage/images/0f/0f03cc81989aa4ee05a417081caf5085bc204cc8ac239251f96608ff3713ae18.webp"
+        },
+        {
           "id": "https://codechina.org/2026/11/make-english-youtube-videos",
           "author": null,
           "description": "我只在镜头前讲了不到一分钟的英语，接着用普通话录制 App 操作，再用 Codex 帮忙剪辑、加上英文旁白。我也试了完全不露脸的做法，两种形式适合不同的视频。",
@@ -205,6 +215,26 @@
       "feedUrl": "https://cuiqingcai.com/atom.xml",
       "siteUrl": "/atom.xml",
       "articles": [
+        {
+          "id": "https://cuiqingcai.com/3095115.html",
+          "author": null,
+          "description": "<blockquote>\n  <p>这是一篇总览文章：<strong>把 Ace Data Cloud 提供的多个 MCP Server 一次性接到 Cursor</strong>，让你在写代码间隙可以直接生图、写歌、做视频、搜索网页、压短链，全部在编辑器里完成。</p>\n  <",
+          "link": "https://cuiqingcai.com/3095115.html",
+          "publishedOn": "2026-11-30T19:18:35.000Z",
+          "wordCount": 1655,
+          "title": "Cursor 对接 Ace Data Cloud MCP",
+          "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
+        },
+        {
+          "id": "https://cuiqingcai.com/3044054.html",
+          "author": null,
+          "description": "<p>OpenAI Tasks API 用于查询此前以 <strong>回调模式</strong> 提交到 OpenAI 图片接口的任务结果。当您无法等待同步 HTTP 响应、或希望事后再次查询任务时，请使用本接口。</p>\n<p>回调模式下，<strong>原始的图片接口在受理",
+          "link": "https://cuiqingcai.com/3044054.html",
+          "publishedOn": "2026-11-30T05:07:34.000Z",
+          "wordCount": 1630,
+          "title": "OpenAI Tasks API 接入与使用",
+          "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
+        },
         {
           "id": "https://cuiqingcai.com/3957536.html",
           "author": null,
@@ -414,26 +444,6 @@
           "wordCount": 1315,
           "title": "Gemini CLI 对接 Google 搜索 MCP",
           "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
-        },
-        {
-          "id": "https://cuiqingcai.com/3885187.html",
-          "author": null,
-          "description": "<p>本文将介绍一种 人像动漫化 API 对接说明，它可以通过输入一张人脸照片，生成个性化的二次元动漫形象，可用于打造个性头像、趣味活动、特效类应用等场景，提升社交娱乐的体验。</p>\n<h2 id=\"申请流程\"><a href=\"#申请流程\" class=\"headerlink",
-          "link": "https://cuiqingcai.com/3885187.html",
-          "publishedOn": "2026-11-16T19:13:07.000Z",
-          "wordCount": 1346,
-          "title": "人像动漫化 API 对接说明",
-          "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
-        },
-        {
-          "id": "https://cuiqingcai.com/3798879.html",
-          "author": null,
-          "description": "<p>在爬虫与反爬虫斗争愈演愈烈的情况下，各大网站和 App 的风控检测越来越强，其中一项就是 IP 封禁。</p>\n<p>为了解决 IP 封禁的困扰，一个有效的方式就是设置代理，设置代理之后，爬虫可以借助代理的 IP 来伪装自己的真实 IP 地址，从而突破反爬虫的限制。</p>",
-          "link": "https://cuiqingcai.com/3798879.html",
-          "publishedOn": "2026-11-15T19:14:39.000Z",
-          "wordCount": 1559,
-          "title": "ADSL 代理对接说明",
-          "imageUrl": "https://cdn.acedata.cloud/a2inin.png"
         }
       ]
     },

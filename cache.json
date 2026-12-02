@@ -116,16 +116,6 @@
           "wordCount": 1173,
           "title": "戒烟",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.kawabangga.com/?p=7461",
-          "author": "laixintao",
-          "description": "我就职的公司东海集团（Shopee 母公司）拓展 AI 云业务（neocloud），现在招聘计算、存储、网络方 […]\nContinue reading...\n相关文章:\n\nGitops 的一些实践经验\n最近的工作感悟",
-          "link": "https://www.kawabangga.com/posts/7461",
-          "publishedOn": "2026-11-18T05:16:09.000Z",
-          "wordCount": 2323,
-          "title": "招聘启事二则",
-          "imageUrl": null
         }
       ]
     },
@@ -215,6 +205,26 @@
       "feedUrl": "https://cuiqingcai.com/atom.xml",
       "siteUrl": "/atom.xml",
       "articles": [
+        {
+          "id": "https://cuiqingcai.com/3181445.html",
+          "author": null,
+          "description": "<p>Copilot 很聪明，但它的知识有截止日期。你问它”Bun 1.2 的 <code>node:http2</code> 兼容性怎么样”，它可能会一本正经地编一个答案。</p>\n<p>现在有个办法：给 Copilot 接一个实时搜索引擎。你照常提问，Copilot 发现自己",
+          "link": "https://cuiqingcai.com/3181445.html",
+          "publishedOn": "2026-12-01T19:17:25.000Z",
+          "wordCount": 1411,
+          "title": "VS Code + Serp MCP",
+          "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
+        },
+        {
+          "id": "https://cuiqingcai.com/3130567.html",
+          "author": null,
+          "description": "<p>Riffusion Tasks API 的主要功能是通过输入 Riffusion Audios Generation API 生成的任务ID来查询该任务的执行情况。</p>\n<p>本文档将详细介绍 Riffusion Tasks API 的对接说明，帮助您轻松集成并充分利用",
+          "link": "https://cuiqingcai.com/3130567.html",
+          "publishedOn": "2026-12-01T05:09:27.000Z",
+          "wordCount": 3116,
+          "title": "Riffusion Tasks API 的对接和使用",
+          "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
+        },
         {
           "id": "https://cuiqingcai.com/3095115.html",
           "author": null,
@@ -403,46 +413,6 @@
           "publishedOn": "2026-11-18T19:13:18.000Z",
           "wordCount": 1279,
           "title": "Codex CLI 配置指南",
-          "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
-        },
-        {
-          "id": "https://cuiqingcai.com/3007199.html",
-          "author": null,
-          "description": "<p><img src=\"https://cdn.acedata.cloud/43970e3f53.png\" alt=\"AI 视频变现\"></p>\n<p>短视频依然是流量之王，而 AI 视频生成正在把制作门槛砸到地板：以前做一条产品广告要找专业团队，现在用 AI 视频 API 几",
-          "link": "https://cuiqingcai.com/3007199.html",
-          "publishedOn": "2026-11-18T05:06:39.000Z",
-          "wordCount": 1436,
-          "title": "AI 短视频变现：帮客户做视频收服务费，客户自助用 API 你拿分销",
-          "imageUrl": "https://cdn.acedata.cloud/43970e3f53.png"
-        },
-        {
-          "id": "https://cuiqingcai.com/3972663.html",
-          "author": null,
-          "description": "<p>GitHub Copilot 官方 BYOK 文档将 VS Code 列为支持的本地客户端，并支持 OpenAI-compatible Provider。VS Code 版本、企业策略和模型可见性会影响最终 endpoint；首次接入请按下文检查实际请求。</p>\n<h2",
-          "link": "https://cuiqingcai.com/3972663.html",
-          "publishedOn": "2026-11-17T19:31:03.000Z",
-          "wordCount": 1252,
-          "title": "VS Code：GitHub Copilot BYOK 接入 Ace Data Cloud",
-          "imageUrl": null
-        },
-        {
-          "id": "https://cuiqingcai.com/3971616.html",
-          "author": null,
-          "description": "<p>根据主题与风格生成标题和歌词，编辑后可用于 <a href=\"https://platform.acedata.cloud/documents/acemusic-audios-integration\" target=\"_blank\" rel=\"noopener\">ACE M",
-          "link": "https://cuiqingcai.com/3971616.html",
-          "publishedOn": "2026-11-17T19:13:36.000Z",
-          "wordCount": 1220,
-          "title": "ACE Music 歌词生成 API",
-          "imageUrl": null
-        },
-        {
-          "id": "https://cuiqingcai.com/3920828.html",
-          "author": null,
-          "description": "<blockquote>\n  <p>📘 <strong>完整指南</strong>：<a href=\"https://platform.acedata.cloud/documents/gemini-cli-mcp-all\" target=\"_blank\" rel=\"noopen",
-          "link": "https://cuiqingcai.com/3920828.html",
-          "publishedOn": "2026-11-17T05:07:08.000Z",
-          "wordCount": 1315,
-          "title": "Gemini CLI 对接 Google 搜索 MCP",
           "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
         }
       ]

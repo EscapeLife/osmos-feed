@@ -51,6 +51,26 @@
       "siteUrl": "https://codechina.org",
       "articles": [
         {
+          "id": "https://codechina.org/2026/12/ai-compute-exports",
+          "author": null,
+          "description": "系列阅读 Anthropic 史诗级上市 9000 亿美元的算力布局 算力出口与中美博弈（本文） 此文总结自我的视频《揭秘Anthropic的史诗级上市的背后，是财富神话还是人类...",
+          "link": "https://codechina.org/2026/12/ai-compute-exports",
+          "publishedOn": "2026-12-03T03:22:19.000Z",
+          "wordCount": 287,
+          "title": "比芯片更隐蔽的降维打击：未来 20 年定义中美博弈的核心战局，是“算力出口”",
+          "imageUrl": "https://codechina.org/storage/images/d7/d721ed79ec19db69d295f7fb3783516bd067572c23bd68114a6857cbb76f81f2.webp"
+        },
+        {
+          "id": "https://codechina.org/2026/12/article",
+          "author": null,
+          "description": "今天，在公众号读到一个老朋友的文章，他说他要下牌桌了。前两天他就聊过AI时代和slop的问题。如今他似乎心灰意冷，另外本来也足够退休，所以要下牌桌了。我特别...",
+          "link": "https://codechina.org/2026/12/article",
+          "publishedOn": "2026-12-03T02:01:20.000Z",
+          "wordCount": 122,
+          "title": "不下牌桌，就还有机会",
+          "imageUrl": "https://codechina.org/storage/images/2d/2d3244599b0dc499e6c146884601ae8d42afebb0ed7088ed7ba6e72c9035f1aa.webp"
+        },
+        {
           "id": "https://codechina.org/2026/11/9000-cny-anthropic-ai",
           "author": null,
           "description": "此文总结自我的视频《揭秘Anthropic的史诗级上市的背后，是财富神话还是人类的未来》。在很多普通网友的印象里，人工智能似乎还停留在“跟 ChatGPT 聊聊天”或者“...",
@@ -205,6 +225,26 @@
       "feedUrl": "https://cuiqingcai.com/atom.xml",
       "siteUrl": "/atom.xml",
       "articles": [
+        {
+          "id": "https://cuiqingcai.com/3303332.html",
+          "author": null,
+          "description": "<h2 id=\"1-获取-API-Key\"><a href=\"#1-获取-API-Key\" class=\"headerlink\" title=\"1. 获取 API Key\"></a>1. 获取 API Key</h2>\n<p>打开 <a href=\"https://platfor",
+          "link": "https://cuiqingcai.com/3303332.html",
+          "publishedOn": "2026-12-03T05:08:52.000Z",
+          "wordCount": 1269,
+          "title": "Hermes Agent 交互向导配置指南",
+          "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
+        },
+        {
+          "id": "https://cuiqingcai.com/3267858.html",
+          "author": null,
+          "description": "<p>OpenCode 官方 IDE Extension 支持 VS Code、Cursor、Windsurf、VSCodium 等编辑器，并复用 OpenCode 本地 runtime 与 Provider 配置。IDE 扩展复用本地 CLI Provider，但不同编辑器版本",
+          "link": "https://cuiqingcai.com/3267858.html",
+          "publishedOn": "2026-12-02T19:17:38.000Z",
+          "wordCount": 1282,
+          "title": "OpenCode IDE Extension 接入 Ace Data Cloud",
+          "imageUrl": null
+        },
         {
           "id": "https://cuiqingcai.com/3181445.html",
           "author": null,
@@ -394,26 +434,6 @@
           "wordCount": 1178,
           "title": "赠送充值卡",
           "imageUrl": null
-        },
-        {
-          "id": "https://cuiqingcai.com/3093612.html",
-          "author": null,
-          "description": "<blockquote>\n  <p>📘 <strong>完整指南</strong>：<a href=\"https://platform.acedata.cloud/documents/vscode-mcp-all\" target=\"_blank\" rel=\"noopener\">",
-          "link": "https://cuiqingcai.com/3093612.html",
-          "publishedOn": "2026-11-19T05:06:52.000Z",
-          "wordCount": 1439,
-          "title": "VS Code + Kling MCP",
-          "imageUrl": null
-        },
-        {
-          "id": "https://cuiqingcai.com/3057998.html",
-          "author": null,
-          "description": "<h2 id=\"1-获取-API-Key\"><a href=\"#1-获取-API-Key\" class=\"headerlink\" title=\"1. 获取 API Key\"></a>1. 获取 API Key</h2>\n<p>打开 <a href=\"https://platfor",
-          "link": "https://cuiqingcai.com/3057998.html",
-          "publishedOn": "2026-11-18T19:13:18.000Z",
-          "wordCount": 1279,
-          "title": "Codex CLI 配置指南",
-          "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
         }
       ]
     },

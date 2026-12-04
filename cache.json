@@ -18,6 +18,16 @@
       "siteUrl": "http://www.ruanyifeng.com/blog/",
       "articles": [
         {
+          "id": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+          "author": null,
+          "description": "这里记录每周值得分享的科技内容，周五发布。...",
+          "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+          "publishedOn": "2026-12-04T00:08:05.000Z",
+          "wordCount": null,
+          "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+          "imageUrl": null
+        },
+        {
           "id": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
           "author": null,
           "description": "这里记录每周值得分享的科技内容，周五发布。...",
@@ -25,16 +35,6 @@
           "publishedOn": "2026-11-27T00:10:30.000Z",
           "wordCount": null,
           "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
-          "imageUrl": null
-        },
-        {
-          "id": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html",
-          "author": null,
-          "description": "这里记录每周值得分享的科技内容，周五发布。...",
-          "link": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html",
-          "publishedOn": "2026-11-20T00:07:30.000Z",
-          "wordCount": null,
-          "title": "科技爱好者周刊（第 420 期）：最分心的一年",
           "imageUrl": null
         }
       ]
@@ -225,6 +225,16 @@
       "feedUrl": "https://cuiqingcai.com/atom.xml",
       "siteUrl": "/atom.xml",
       "articles": [
+        {
+          "id": "https://cuiqingcai.com/3354032.html",
+          "author": null,
+          "description": "<blockquote>\n  <p>📘 <strong>完整指南</strong>：<a href=\"https://platform.acedata.cloud/documents/opencode-mcp-all\" target=\"_blank\" rel=\"noopener",
+          "link": "https://cuiqingcai.com/3354032.html",
+          "publishedOn": "2026-12-03T19:13:52.000Z",
+          "wordCount": 1314,
+          "title": "OpenCode 对接 Face Transform 面部转换 MCP",
+          "imageUrl": null
+        },
         {
           "id": "https://cuiqingcai.com/3303332.html",
           "author": null,
@@ -423,16 +433,6 @@
           "publishedOn": "2026-11-20T19:12:44.000Z",
           "wordCount": 1237,
           "title": "获取 AceDataCloud 平台文档详情",
-          "imageUrl": null
-        },
-        {
-          "id": "https://cuiqingcai.com/3144393.html",
-          "author": null,
-          "description": "<p>在「我的应用」选择可赠的 Usage 余额，进入独立创建页，设定每张面额、份数、领取截止时间、卡面样式和可选的指定领取人，即可创建一条分享链接。可按用户 ID、用户名、邮箱或手机号精确查找领取人；不指定领取人则公开领取。新建卡只支持流光丝带、花语、晨曦和庆典彩带四种主题封面",
-          "link": "https://cuiqingcai.com/3144393.html",
-          "publishedOn": "2026-11-19T19:13:13.000Z",
-          "wordCount": 1178,
-          "title": "赠送充值卡",
           "imageUrl": null
         }
       ]

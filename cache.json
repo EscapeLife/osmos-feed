@@ -109,16 +109,6 @@
           "wordCount": 248,
           "title": "算力的“文艺复兴”：为什么说 AI 不是泡沫，而是计算机普及的第四个时代？",
           "imageUrl": "https://codechina.org/storage/images/ce/ce206fdec8dfad02ac6b93c1b0c50826f2b91e672e9b63e89363b5d4abe73789.webp"
-        },
-        {
-          "id": "https://codechina.org/2026/11/jensen-huang-nvidia-leadership",
-          "author": null,
-          "description": "乔布斯和奥尔特曼的回归，让人想起英伟达今天的处境。要理解这家公司接下来需要怎样的掌舵人，还得回到一次关于游戏显卡的决定。",
-          "link": "https://codechina.org/2026/11/jensen-huang-nvidia-leadership",
-          "publishedOn": "2026-11-22T04:33:41.000Z",
-          "wordCount": 415,
-          "title": "黄仁勋会回来吗？英伟达仍需要有远见的领导者",
-          "imageUrl": "https://codechina.org/storage/images/c2/c2b438fa7b86d08705039708f7878756d00ef047c94f626aea606217e05e138e.webp"
         }
       ]
     },
@@ -138,18 +128,7 @@
       "title": "laike9m's blog",
       "feedUrl": "https://laike9m.com/blog/rss",
       "siteUrl": "https://laike9m.com/blog/rss",
-      "articles": [
-        {
-          "id": "https://laike9m.com/blog/what-ai-is-bad-at,174/",
-          "author": null,
-          "description": "为什么 AI 几乎统治了所有智力活动，却还没在投资上打败人类？文章以全美投资大赛（USIC）最新成绩为引子，提出「简单输入→复杂输出」与「复杂输入→简单输出」的四象限框架，解释 AI 为何在围棋、编程、数学上已彻底超越人类，却在面对开放、复杂的真实世界输入时仍显不足。投资只是表象，真正的问题是：当输入不再有限且可离散化时，人类的经验、直觉与对异常的敏感仍具独特优势。\r\n\r\nWhy hasn’t AI beaten humans at investing, even as it dominates almost every other intellectual domain? Using recent US Investing Championship results as a starting point, this essay introduces a simple 2×2 framework of input/output complexity. It explains why AI has thoroughly surpassed humans in “simple input → complex output” tasks like Go, programming, and math, yet still struggles with open-ended, complex real-world inputs—of which investing is a prime example.",
-          "link": "https://laike9m.com/blog/what-ai-is-bad-at,174/",
-          "publishedOn": "2026-11-22T06:07:57.000Z",
-          "wordCount": 585,
-          "title": "What AI Is Bad at?",
-          "imageUrl": "https://laike9m.com/static/css3two_blog/images/thumbnail.png"
-        }
-      ]
+      "articles": []
     },
     {
       "title": "Frost's Blog",
@@ -203,6 +182,46 @@
       "feedUrl": "https://cuiqingcai.com/atom.xml",
       "siteUrl": "/atom.xml",
       "articles": [
+        {
+          "id": "https://cuiqingcai.com/3613294.html",
+          "author": null,
+          "description": "<blockquote>\n  <p>📘 <strong>总览指南</strong>：<a href=\"https://platform.acedata.cloud/documents/claude-desktop-mcp-all\" target=\"_blank\" rel=\"no",
+          "link": "https://cuiqingcai.com/3613294.html",
+          "publishedOn": "2026-12-06T19:14:54.000Z",
+          "wordCount": 1550,
+          "title": "Claude 对接 Veo MCP",
+          "imageUrl": null
+        },
+        {
+          "id": "https://cuiqingcai.com/3526789.html",
+          "author": null,
+          "description": "<p>官网在 <a href=\"https://suno.com/create\" target=\"_blank\" rel=\"noopener\">Create</a> 选择 <strong>+ Audio → Upload</strong>，导入的素材可用于翻唱、续写或添加音轨。A",
+          "link": "https://cuiqingcai.com/3526789.html",
+          "publishedOn": "2026-12-05T19:13:09.000Z",
+          "wordCount": 1653,
+          "title": "Suno 上传参考音频 API 对接说明",
+          "imageUrl": "https://cdn.acedata.cloud/uploads/0e1121d8-2c11-45f3-a5ae-ad52cc07bb77.jpg"
+        },
+        {
+          "id": "https://cuiqingcai.com/3475922.html",
+          "author": null,
+          "description": "<p>OpenAI MCP 把对话、Responses、图片、向量和音频能力放入同一次客户端连接。也可以在本地只启用 GPT Image 的五个工具。</p>\n<h2 id=\"连接托管服务\"><a href=\"#连接托管服务\" class=\"headerlink\" title=\"",
+          "link": "https://cuiqingcai.com/3475922.html",
+          "publishedOn": "2026-12-05T05:05:22.000Z",
+          "wordCount": 1456,
+          "title": "OpenAI MCP 对接指南",
+          "imageUrl": null
+        },
+        {
+          "id": "https://cuiqingcai.com/3440343.html",
+          "author": null,
+          "description": "<blockquote>\n  <p>📘 <strong>完整指南</strong>：<a href=\"https://platform.acedata.cloud/documents/vscode-mcp-all\" target=\"_blank\" rel=\"noopener\">",
+          "link": "https://cuiqingcai.com/3440343.html",
+          "publishedOn": "2026-12-04T19:12:23.000Z",
+          "wordCount": 1353,
+          "title": "VS Code + Fish Audio MCP",
+          "imageUrl": null
+        },
         {
           "id": "https://cuiqingcai.com/3354032.html",
           "author": null,
@@ -371,26 +390,6 @@
           "publishedOn": "2026-11-22T19:14:50.000Z",
           "wordCount": 1479,
           "title": "获取 AceDataCloud 平台 API 调用量聚合统计",
-          "imageUrl": null
-        },
-        {
-          "id": "https://cuiqingcai.com/3352721.html",
-          "author": null,
-          "description": "<p>本文介绍 MiniMax H3 任务查询 API 的对接与使用。该接口用于查询、批量列出或删除 <a href=\"/documents/minimax-videos-integration\">MiniMax H3 视频生成 API</a> 创建的异步任务。</p>\n<h2",
-          "link": "https://cuiqingcai.com/3352721.html",
-          "publishedOn": "2026-11-22T05:05:21.000Z",
-          "wordCount": 1755,
-          "title": "MiniMax H3 任务查询 API 对接指南",
-          "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
-        },
-        {
-          "id": "https://cuiqingcai.com/3317182.html",
-          "author": null,
-          "description": "<p>MiMo 2.6 Pro 和 MiMo 2.6 Flash 是小米 MiMo 系列模型。本接口使用 OpenAI Chat Completions 格式，按输入、输出和缓存命中 token 计费。</p>\n<h2 id=\"模型与接口\"><a href=\"#模型与接口\" cl",
-          "link": "https://cuiqingcai.com/3317182.html",
-          "publishedOn": "2026-11-21T19:13:02.000Z",
-          "wordCount": 1273,
-          "title": "MiMo 对话 API 接入指南",
           "imageUrl": null
         }
       ]

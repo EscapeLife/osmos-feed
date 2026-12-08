@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.escapelife.site/osmos-feed/index.html</id>
     <title>escapelife::feed</title>
-    <updated>2026-12-07T05:34:11.426Z</updated>
+    <updated>2026-12-08T09:16:01.815Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://www.escapelife.site/osmos-feed/index.html"/>
     <link rel="self" href="https://www.escapelife.site/osmos-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Cline for VS Code 配置指南]]></title>
+        <id>https://cuiqingcai.com/3699566.html</id>
+        <link href="https://cuiqingcai.com/3699566.html"/>
+        <updated>2026-12-07T19:12:46.000Z</updated>
+        <summary type="html"><![CDATA[<h2 id="1-获取-API-Key"><a href="#1-获取-API-Key" class="headerlink" title="1. 获取 API Key"></a>1. 获取 API Key</h2>
+<p>在<a href="https://platform.]]></summary>
+        <author>
+            <name>静觅</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SeeDream 图像生成 API：一次调用出高分辨率成图，附真实示例与成本]]></title>
+        <id>https://cuiqingcai.com/3648851.html</id>
+        <link href="https://cuiqingcai.com/3648851.html"/>
+        <updated>2026-12-07T05:07:31.000Z</updated>
+        <summary type="html"><![CDATA[<p>SeeDream 是字节 Doubao 系的文生图 / 图生图模型，强在<strong>高分辨率</strong>和<strong>画面质感</strong>——出图能到 2K/4K，产品图、海报、商业级静物这类需要”看着就精致”的场景很合适。</p>
+<p>这篇讲怎么用]]></summary>
+        <author>
+            <name>静觅</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Claude 对接 Veo MCP]]></title>
         <id>https://cuiqingcai.com/3613294.html</id>
@@ -291,37 +313,6 @@
         <summary type="html"><![CDATA[本文整理自《Tinyfool的胡说八道》视频（观看原视频）第三部分核心观点，从“计算机普及史”的底层逻辑重新审视 AI 浪潮。随着头部 AI 公司的估值飙升至万亿级别，...]]></summary>
         <author>
             <name>CodeChina · Tinyfool</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hailuo Tasks API 的对接和使用]]></title>
-        <id>https://cuiqingcai.com/3490032.html</id>
-        <link href="https://cuiqingcai.com/3490032.html"/>
-        <updated>2026-11-23T19:13:52.000Z</updated>
-        <summary type="html"><![CDATA[<p>Hailuo Tasks API 的主要功能是通过输入 Hailuo Videos Generation API 生成的任务ID来查询该任务的执行情况。</p>
-<p>本文档将详细介绍 Hailuo Tasks API 的对接说明，帮助您轻松集成并充分利用该 API 的强大]]></summary>
-        <author>
-            <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Coze 自定义模型接入总览]]></title>
-        <id>https://cuiqingcai.com/3439236.html</id>
-        <link href="https://cuiqingcai.com/3439236.html"/>
-        <updated>2026-11-23T05:07:16.000Z</updated>
-        <summary type="html"><![CDATA[<p>Coze 官方支持接入自定义模型，并提供 OpenAI Chat API、OpenAI Responses API 和 Anthropic Messages API 三种协议。三条路线的 Base URL、路径拼接、Header、streaming 和工具调用合同不同，因此]]></summary>
-        <author>
-            <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[获取 AceDataCloud 平台 API 调用量聚合统计]]></title>
-        <id>https://cuiqingcai.com/3403690.html</id>
-        <link href="https://cuiqingcai.com/3403690.html"/>
-        <updated>2026-11-22T19:14:50.000Z</updated>
-        <summary type="html"><![CDATA[<p>按日期和 API 汇总当前账户的请求次数与实际扣除额度，适合制作月报、趋势图和成本分析。需要逐条排错时使用<a href="https://platform.acedata.cloud/documents/platform-usage-list" target="_blan]]></summary>
-        <author>
-            <name>静觅</name>
         </author>
     </entry>
 </feed>

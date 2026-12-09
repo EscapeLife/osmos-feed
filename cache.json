@@ -99,16 +99,6 @@
           "wordCount": 180,
           "title": "净募资 1170 亿、7 位创始人套现近 20 亿：Anthropic 史诗级上市是财富神话，还是超级豪赌？",
           "imageUrl": "https://codechina.org/storage/images/9b/9b93ff1b5c77991d131b22cb6ddf14ea995befce28bc49faaf95bc7bdecd50bf.webp"
-        },
-        {
-          "id": "https://codechina.org/2026/11/ai-computer-g4",
-          "author": null,
-          "description": "本文整理自《Tinyfool的胡说八道》视频（观看原视频）第三部分核心观点，从“计算机普及史”的底层逻辑重新审视 AI 浪潮。随着头部 AI 公司的估值飙升至万亿级别，...",
-          "link": "https://codechina.org/2026/11/ai-computer-g4",
-          "publishedOn": "2026-11-24T01:07:20.000Z",
-          "wordCount": 248,
-          "title": "算力的“文艺复兴”：为什么说 AI 不是泡沫，而是计算机普及的第四个时代？",
-          "imageUrl": "https://codechina.org/storage/images/ce/ce206fdec8dfad02ac6b93c1b0c50826f2b91e672e9b63e89363b5d4abe73789.webp"
         }
       ]
     },
@@ -169,7 +159,18 @@
       "title": "云风的 BLOG",
       "feedUrl": "https://blog.codingnow.com/atom.xml",
       "siteUrl": "https://blog.codingnow.com/",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://blog.codingnow.com/2026/12/proofread.html",
+          "author": null,
+          "description": "我写 blog 时经常出现错别字，一些读者也在留言中提醒我改过来。 今天打算写一篇关于最近玩的游戏体验的 blog ，动笔之前想到其实我可以借助 ollama 的本地模型帮我校对一下错别字。有上次用本地模型做 ocr 的经验，我花半天时间写了个小工具。 这次想学点新东西。研究了一下 ollama 利用 Structured Outputs（结构化输出） 实现的 Constrained Decoding 。因为规范了输出格式，才好把模型处理的结果交给程序脚本做进一步自动化处理。...",
+          "link": "https://blog.codingnow.com/2026/12/proofread.html",
+          "publishedOn": "2026-12-08T10:11:22.000Z",
+          "wordCount": 90,
+          "title": "利用本地模型校对错别字",
+          "imageUrl": null
+        }
+      ]
     },
     {
       "title": "piglei",
@@ -182,6 +183,26 @@
       "feedUrl": "https://cuiqingcai.com/atom.xml",
       "siteUrl": "/atom.xml",
       "articles": [
+        {
+          "id": "https://cuiqingcai.com/3786137.html",
+          "author": null,
+          "description": "<p>本文将介绍一种 hCaptcha 图像识别 API 对接说明，它可以通过用户输入识别的内容和 hCaptcha验证码图像，最后返回需要点击的小图像的坐标，完成验证。</p>\n<h2 id=\"申请流程\"><a href=\"#申请流程\" class=\"headerlink\" t",
+          "link": "https://cuiqingcai.com/3786137.html",
+          "publishedOn": "2026-12-08T19:15:37.000Z",
+          "wordCount": 1540,
+          "title": "hCaptcha 图像识别 API 对接说明",
+          "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
+        },
+        {
+          "id": "https://cuiqingcai.com/3735197.html",
+          "author": null,
+          "description": "<blockquote>\n  <p>📘 <strong>Overview</strong>：<a href=\"https://platform.acedata.cloud/documents/cursor-mcp-all\" target=\"_blank\" rel=\"noopen",
+          "link": "https://cuiqingcai.com/3735197.html",
+          "publishedOn": "2026-12-08T05:06:37.000Z",
+          "wordCount": 1318,
+          "title": "Cursor 对接 Hailuo (MiniMax) MCP",
+          "imageUrl": null
+        },
         {
           "id": "https://cuiqingcai.com/3699566.html",
           "author": null,
@@ -360,26 +381,6 @@
           "publishedOn": "2026-11-25T19:13:06.000Z",
           "wordCount": 1319,
           "title": "Cursor 对接 Seedance MCP",
-          "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
-        },
-        {
-          "id": "https://cuiqingcai.com/3576414.html",
-          "author": null,
-          "description": "<blockquote>\n  <p>📘 <strong>Overview</strong>：<a href=\"https://platform.acedata.cloud/documents/opencode-mcp-all\" target=\"_blank\" rel=\"noop",
-          "link": "https://cuiqingcai.com/3576414.html",
-          "publishedOn": "2026-11-24T19:13:34.000Z",
-          "wordCount": 1495,
-          "title": "OpenCode 对接 Seedream MCP",
-          "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
-        },
-        {
-          "id": "https://cuiqingcai.com/3525624.html",
-          "author": null,
-          "description": "<p>你花了两周做了个漂亮的 Landing Page，PM 说”拍个动态效果的演示视频发社交媒体”。你一脸懵——写代码可以，但拍视频？</p>\n<p>不用拍。在 Cursor 里继续你的工作，告诉 AI：</p>\n<figure class=\"highlight angelsc",
-          "link": "https://cuiqingcai.com/3525624.html",
-          "publishedOn": "2026-11-24T05:07:04.000Z",
-          "wordCount": 1344,
-          "title": "Cursor 对接 Luma MCP",
           "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
         }
       ]

@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.escapelife.site/osmos-feed/index.html</id>
     <title>escapelife::feed</title>
-    <updated>2026-12-09T08:53:53.058Z</updated>
+    <updated>2026-12-10T12:22:23.870Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://www.escapelife.site/osmos-feed/index.html"/>
     <link rel="self" href="https://www.escapelife.site/osmos-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[NemesIIS（CVE-2026-142748）漏洞简析]]></title>
+        <id>https://www.leavesongs.com/PENETRATION/nemes-iis-analysis.html</id>
+        <link href="https://www.leavesongs.com/PENETRATION/nemes-iis-analysis.html"/>
+        <updated>2026-12-10T11:30:00.000Z</updated>
+        <summary type="html"><![CDATA[NemesIIS（CVE-2026-142748）是 ASP.NET（.NET Framework 版）动态编译流程中的一个代码注入漏洞，未经认证的攻击者只需发送一个经过精心构造的 GET 请求，就能在默认安装的 IIS 服务器上以应用池账号的权限执行任意代码。而且这完全是一个逻辑漏洞，不需要任何二进制相关的利用技巧，所以利用成本非常低，成功率又很高。
+AI时代，人类仍然需要对漏洞有一定了解...]]></summary>
+        <author>
+            <name>phithon</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[hCaptcha 图像识别 API 对接说明]]></title>
         <id>https://cuiqingcai.com/3786137.html</id>
@@ -292,26 +303,6 @@
 <p>本文档将详细介绍 Pixverse Tasks API 的对接说明，帮助您轻松集成并充分利用该 A]]></summary>
         <author>
             <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cursor 对接 Seedance MCP]]></title>
-        <id>https://cuiqingcai.com/3662786.html</id>
-        <link href="https://cuiqingcai.com/3662786.html"/>
-        <updated>2026-11-25T19:13:06.000Z</updated>
-        <summary type="html"><![CDATA[<p>Seedance 是字节跳动推出的 AI 视频生成模型，对中文描述的理解非常准确，生成的视频动态自然、画面精致。通过 Seedance MCP Server，你可以在 Cursor 中用自然语言直接生成视频——描述一个场景，几分钟就能拿到成片，支持文本生成视频和图片生成视频]]></summary>
-        <author>
-            <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[净募资 1170 亿、7 位创始人套现近 20 亿：Anthropic 史诗级上市是财富神话，还是超级豪赌？]]></title>
-        <id>https://codechina.org/2026/11/1170-7-20-anthropic</id>
-        <link href="https://codechina.org/2026/11/1170-7-20-anthropic"/>
-        <updated>2026-11-25T14:06:09.000Z</updated>
-        <summary type="html"><![CDATA[此文总结自我的视频《揭秘Anthropic的史诗级上市的背后，是财富神话还是人类的未来》。2026 年 11 月 20 日，全球科技与金融圈见证了历史性的一刻：人工智能巨头...]]></summary>
-        <author>
-            <name>CodeChina · Tinyfool</name>
         </author>
     </entry>
 </feed>

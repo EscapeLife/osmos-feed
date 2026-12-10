@@ -89,16 +89,6 @@
           "wordCount": 220,
           "title": "英语口语不流利，我是怎么做 YouTube 英文视频的",
           "imageUrl": "https://codechina.org/storage/images/15/159001e22e3da035fabe222d9ea322c135ebc2ac7944f42e9cc364cb476d37b8.webp"
-        },
-        {
-          "id": "https://codechina.org/2026/11/1170-7-20-anthropic",
-          "author": null,
-          "description": "此文总结自我的视频《揭秘Anthropic的史诗级上市的背后，是财富神话还是人类的未来》。2026 年 11 月 20 日，全球科技与金融圈见证了历史性的一刻：人工智能巨头...",
-          "link": "https://codechina.org/2026/11/1170-7-20-anthropic",
-          "publishedOn": "2026-11-25T14:06:09.000Z",
-          "wordCount": 180,
-          "title": "净募资 1170 亿、7 位创始人套现近 20 亿：Anthropic 史诗级上市是财富神话，还是超级豪赌？",
-          "imageUrl": "https://codechina.org/storage/images/9b/9b93ff1b5c77991d131b22cb6ddf14ea995befce28bc49faaf95bc7bdecd50bf.webp"
         }
       ]
     },
@@ -372,16 +362,6 @@
           "wordCount": 1751,
           "title": "Pixverse Tasks API 的对接和使用",
           "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
-        },
-        {
-          "id": "https://cuiqingcai.com/3662786.html",
-          "author": null,
-          "description": "<p>Seedance 是字节跳动推出的 AI 视频生成模型，对中文描述的理解非常准确，生成的视频动态自然、画面精致。通过 Seedance MCP Server，你可以在 Cursor 中用自然语言直接生成视频——描述一个场景，几分钟就能拿到成片，支持文本生成视频和图片生成视频",
-          "link": "https://cuiqingcai.com/3662786.html",
-          "publishedOn": "2026-11-25T19:13:06.000Z",
-          "wordCount": 1319,
-          "title": "Cursor 对接 Seedance MCP",
-          "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
         }
       ]
     },
@@ -395,7 +375,18 @@
       "title": "离别歌",
       "feedUrl": "https://www.leavesongs.com/feed",
       "siteUrl": "https://www.leavesongs.com",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://www.leavesongs.com/PENETRATION/nemes-iis-analysis.html",
+          "author": "phithon",
+          "description": "NemesIIS（CVE-2026-142748）是 ASP.NET（.NET Framework 版）动态编译流程中的一个代码注入漏洞，未经认证的攻击者只需发送一个经过精心构造的 GET 请求，就能在默认安装的 IIS 服务器上以应用池账号的权限执行任意代码。而且这完全是一个逻辑漏洞，不需要任何二进制相关的利用技巧，所以利用成本非常低，成功率又很高。\nAI时代，人类仍然需要对漏洞有一定了解...",
+          "link": "https://www.leavesongs.com/PENETRATION/nemes-iis-analysis.html",
+          "publishedOn": "2026-12-10T11:30:00.000Z",
+          "wordCount": 618,
+          "title": "NemesIIS（CVE-2026-142748）漏洞简析",
+          "imageUrl": null
+        }
+      ]
     },
     {
       "title": "Reimu's blog",

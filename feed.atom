@@ -2,10 +2,31 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.escapelife.site/osmos-feed/index.html</id>
     <title>escapelife::feed</title>
-    <updated>2026-12-10T12:22:23.870Z</updated>
+    <updated>2026-12-11T13:02:28.542Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://www.escapelife.site/osmos-feed/index.html"/>
     <link rel="self" href="https://www.escapelife.site/osmos-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[科技爱好者周刊（第 423 期）：密码学发生了什么事]]></title>
+        <id>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html</id>
+        <link href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html"/>
+        <updated>2026-12-10T23:55:00.000Z</updated>
+        <summary type="html"><![CDATA[这里记录每周值得分享的科技内容，周五发布。...]]></summary>
+        <author>
+            <name>阮一峰的网络日志</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[VS Code + Wan MCP]]></title>
+        <id>https://cuiqingcai.com/3958984.html</id>
+        <link href="https://cuiqingcai.com/3958984.html"/>
+        <updated>2026-12-10T19:16:24.000Z</updated>
+        <summary type="html"><![CDATA[<blockquote>
+  <p>📘 <strong>完整指南</strong>：<a href="https://platform.acedata.cloud/documents/vscode-mcp-all" target="_blank" rel="noopener">]]></summary>
+        <author>
+            <name>静觅</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[NemesIIS（CVE-2026-142748）漏洞简析]]></title>
         <id>https://www.leavesongs.com/PENETRATION/nemes-iis-analysis.html</id>
@@ -280,27 +301,6 @@ AI时代，人类仍然需要对漏洞有一定了解...]]></summary>
         <updated>2026-11-27T19:12:43.000Z</updated>
         <summary type="html"><![CDATA[<blockquote>
   <p>📘 <strong>完整指南</strong>：<a href="https://platform.acedata.cloud/documents/codex-mcp-all" target="_blank" rel="noopener">在]]></summary>
-        <author>
-            <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[科技爱好者周刊（第 421 期）：AI 的疯狂造富]]></title>
-        <id>http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html</id>
-        <link href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html"/>
-        <updated>2026-11-27T00:10:30.000Z</updated>
-        <summary type="html"><![CDATA[这里记录每周值得分享的科技内容，周五发布。...]]></summary>
-        <author>
-            <name>阮一峰的网络日志</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Pixverse Tasks API 的对接和使用]]></title>
-        <id>https://cuiqingcai.com/3749201.html</id>
-        <link href="https://cuiqingcai.com/3749201.html"/>
-        <updated>2026-11-26T19:13:21.000Z</updated>
-        <summary type="html"><![CDATA[<p>Pixverse Tasks API 的主要功能是通过输入 Pixverse Videos Generation API 生成的任务ID来查询该任务的执行情况。</p>
-<p>本文档将详细介绍 Pixverse Tasks API 的对接说明，帮助您轻松集成并充分利用该 A]]></summary>
         <author>
             <name>静觅</name>
         </author>

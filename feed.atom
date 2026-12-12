@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.escapelife.site/osmos-feed/index.html</id>
     <title>escapelife::feed</title>
-    <updated>2026-12-11T13:02:28.542Z</updated>
+    <updated>2026-12-12T13:11:54.229Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://www.escapelife.site/osmos-feed/index.html"/>
     <link rel="self" href="https://www.escapelife.site/osmos-feed/feed.atom"/>
@@ -282,27 +282,6 @@ AI时代，人类仍然需要对漏洞有一定了解...]]></summary>
         <summary type="html"><![CDATA[我只在镜头前讲了不到一分钟的英语，接着用普通话录制 App 操作，再用 Codex 帮忙剪辑、加上英文旁白。我也试了完全不露脸的做法，两种形式适合不同的视频。]]></summary>
         <author>
             <name>CodeChina · Tinyfool</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[《影之刃零》拾遗]]></title>
-        <id>https://frostming.com/2026/blade-zero/</id>
-        <link href="https://frostming.com/posts/2026/blade-zero/"/>
-        <updated>2026-11-28T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Frost Ming's personal blog]]></summary>
-        <author>
-            <name>Frost's Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Codex CLI 对接 Suno MCP]]></title>
-        <id>https://cuiqingcai.com/3835563.html</id>
-        <link href="https://cuiqingcai.com/3835563.html"/>
-        <updated>2026-11-27T19:12:43.000Z</updated>
-        <summary type="html"><![CDATA[<blockquote>
-  <p>📘 <strong>完整指南</strong>：<a href="https://platform.acedata.cloud/documents/codex-mcp-all" target="_blank" rel="noopener">在]]></summary>
-        <author>
-            <name>静觅</name>
         </author>
     </entry>
 </feed>

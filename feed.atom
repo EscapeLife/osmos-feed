@@ -2,10 +2,31 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.escapelife.site/osmos-feed/index.html</id>
     <title>escapelife::feed</title>
-    <updated>2026-12-12T13:11:54.229Z</updated>
+    <updated>2026-12-13T11:03:07.138Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://www.escapelife.site/osmos-feed/index.html"/>
     <link rel="self" href="https://www.escapelife.site/osmos-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Tripo 3D MCP 对接指南]]></title>
+        <id>https://cuiqingcai.com/3080782.html</id>
+        <link href="https://cuiqingcai.com/3080782.html"/>
+        <updated>2026-12-12T05:06:22.000Z</updated>
+        <summary type="html"><![CDATA[<p>Tripo 3D MCP 可以根据文字、单图或多视图生成 3D 模型，再为模型贴图、转换格式、绑定骨骼或应用动作。后续处理需要用到模型资产 ID。</p>
+<h2 id="连接托管服务"><a href="#连接托管服务" class="headerlink" title=]]></summary>
+        <author>
+            <name>静觅</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[查询 Tripo 模型任务]]></title>
+        <id>https://cuiqingcai.com/3045291.html</id>
+        <link href="https://cuiqingcai.com/3045291.html"/>
+        <updated>2026-12-11T19:14:51.000Z</updated>
+        <summary type="html"><![CDATA[<p>凭 AceDataCloud Token 调用 <code>POST /tripo/tasks</code>。查询免费，使用与生成相同的账号。单笔用 <code>id</code> 或 <code>trace_id</code>，<code>action</code> 默认]]></summary>
+        <author>
+            <name>静觅</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[科技爱好者周刊（第 423 期）：密码学发生了什么事]]></title>
         <id>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html</id>
@@ -261,27 +282,6 @@ AI时代，人类仍然需要对漏洞有一定了解...]]></summary>
 <h2 id="申请流程"><a href="#申请流]]></summary>
         <author>
             <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[视频重生成集成指南]]></title>
-        <id>https://cuiqingcai.com/3922000.html</id>
-        <link href="https://cuiqingcai.com/3922000.html"/>
-        <updated>2026-11-28T19:13:20.000Z</updated>
-        <summary type="html"><![CDATA[<p>使用 <code>POST /minimax/regenerate</code> 提交任务，通过已有 <code>POST /minimax/tasks</code> 查询结果；支持 <code>async=true</code> 和完成回调。</p>
-<p>输出分辨率固定]]></summary>
-        <author>
-            <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[英语口语不流利，我是怎么做 YouTube 英文视频的]]></title>
-        <id>https://codechina.org/2026/11/make-english-youtube-videos</id>
-        <link href="https://codechina.org/2026/11/make-english-youtube-videos"/>
-        <updated>2026-11-28T04:48:05.000Z</updated>
-        <summary type="html"><![CDATA[我只在镜头前讲了不到一分钟的英语，接着用普通话录制 App 操作，再用 Codex 帮忙剪辑、加上英文旁白。我也试了完全不露脸的做法，两种形式适合不同的视频。]]></summary>
-        <author>
-            <name>CodeChina · Tinyfool</name>
         </author>
     </entry>
 </feed>

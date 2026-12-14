@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.escapelife.site/osmos-feed/index.html</id>
     <title>escapelife::feed</title>
-    <updated>2026-12-13T11:03:07.138Z</updated>
+    <updated>2026-12-14T11:50:55.787Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://www.escapelife.site/osmos-feed/index.html"/>
     <link rel="self" href="https://www.escapelife.site/osmos-feed/feed.atom"/>
@@ -269,17 +269,6 @@ AI时代，人类仍然需要对漏洞有一定了解...]]></summary>
         <updated>2026-11-30T05:07:34.000Z</updated>
         <summary type="html"><![CDATA[<p>OpenAI Tasks API 用于查询此前以 <strong>回调模式</strong> 提交到 OpenAI 图片接口的任务结果。当您无法等待同步 HTTP 响应、或希望事后再次查询任务时，请使用本接口。</p>
 <p>回调模式下，<strong>原始的图片接口在受理]]></summary>
-        <author>
-            <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cloudflare Turnstile 协议识别 API 对接说明]]></title>
-        <id>https://cuiqingcai.com/3957536.html</id>
-        <link href="https://cuiqingcai.com/3957536.html"/>
-        <updated>2026-11-29T05:05:36.000Z</updated>
-        <summary type="html"><![CDATA[<p>本文将介绍一种 Cloudflare Turnstile 协议识别 API 对接说明，它可让用户无需识别和点选 Turnstile 验证码，仅需通过提交 Website Key 即可实现后台自动解码，完成验证。</p>
-<h2 id="申请流程"><a href="#申请流]]></summary>
         <author>
             <name>静觅</name>
         </author>

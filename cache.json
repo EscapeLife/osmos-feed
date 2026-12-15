@@ -69,16 +69,6 @@
           "wordCount": 122,
           "title": "不下牌桌，就还有机会",
           "imageUrl": "https://codechina.org/storage/images/2d/2d3244599b0dc499e6c146884601ae8d42afebb0ed7088ed7ba6e72c9035f1aa.webp"
-        },
-        {
-          "id": "https://codechina.org/2026/11/9000-cny-anthropic-ai",
-          "author": null,
-          "description": "此文总结自我的视频《揭秘Anthropic的史诗级上市的背后，是财富神话还是人类的未来》。在很多普通网友的印象里，人工智能似乎还停留在“跟 ChatGPT 聊聊天”或者“...",
-          "link": "https://codechina.org/2026/11/9000-cny-anthropic-ai",
-          "publishedOn": "2026-11-30T10:31:04.000Z",
-          "wordCount": 298,
-          "title": "9000 亿美元算力狂飙！翻开 Anthropic 招股书，我看到了 AI 吞噬现实世界的三大信号",
-          "imageUrl": "https://codechina.org/storage/images/0f/0f03cc81989aa4ee05a417081caf5085bc204cc8ac239251f96608ff3713ae18.webp"
         }
       ]
     },
@@ -104,7 +94,18 @@
       "title": "Frost's Blog",
       "feedUrl": "https://frostming.com/feed.xml",
       "siteUrl": "https://frostming.com/",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://frostming.com/2026/friendship/",
+          "author": null,
+          "description": "Frost Ming's personal blog",
+          "link": "https://frostming.com/posts/2026/friendship/",
+          "publishedOn": "2026-12-15T00:00:00.000Z",
+          "wordCount": 640,
+          "title": "友情维护",
+          "imageUrl": "https://frostming.com/og/2026/friendship.png"
+        }
+      ]
     },
     {
       "title": "Posts on Jiayuan Thoughts",
@@ -152,6 +153,46 @@
       "feedUrl": "https://cuiqingcai.com/atom.xml",
       "siteUrl": "/atom.xml",
       "articles": [
+        {
+          "id": "https://cuiqingcai.com/3304561.html",
+          "author": null,
+          "description": "<p>通过 <code>POST /magi/videos</code> 生成 4 至 30 秒的 1080p MP4 视频。默认带音轨，支持文字生成、首尾帧以及图片、视频和音频参考。生成时长按整数秒指定，默认为 5 秒。</p>\n<p>以下请求提交一段 4 秒短片，返回的 <c",
+          "link": "https://cuiqingcai.com/3304561.html",
+          "publishedOn": "2026-12-14T19:16:01.000Z",
+          "wordCount": 1241,
+          "title": "MAGI-2 视频生成",
+          "imageUrl": null
+        },
+        {
+          "id": "https://cuiqingcai.com/3218280.html",
+          "author": null,
+          "description": "<blockquote>\n  <p>📘 <strong>总览指南</strong>：<a href=\"https://platform.acedata.cloud/documents/claude-desktop-mcp-all\" target=\"_blank\" rel=\"no",
+          "link": "https://cuiqingcai.com/3218280.html",
+          "publishedOn": "2026-12-13T19:18:00.000Z",
+          "wordCount": 1522,
+          "title": "Claude 对接 Flux MCP",
+          "imageUrl": null
+        },
+        {
+          "id": "https://cuiqingcai.com/3167177.html",
+          "author": null,
+          "description": "<p>系统分配的网址已经能打开了吗？能打开，就可以换成自己的地址，例如 <code>studio.example.com</code>。<strong>先在 Studio 绑定，再去域名服务商添加解析，最后检查 HTTPS。</strong></p>\n<p>域名解析（DNS）可以",
+          "link": "https://cuiqingcai.com/3167177.html",
+          "publishedOn": "2026-12-13T05:06:17.000Z",
+          "wordCount": 1279,
+          "title": "给 Studio 绑定自己的域名",
+          "imageUrl": "https://cdn.acedata.cloud/uploads/e554507e-e308-48a6-93bb-4ea0d112b9ac"
+        },
+        {
+          "id": "https://cuiqingcai.com/3131738.html",
+          "author": null,
+          "description": "<p>为一个或多个 Application 创建待支付订单。创建会写入订单，但不会自动完成付款；付款前应核对响应中的 <code>price</code>、套餐和 Application。</p>\n<h2 id=\"准备工作\"><a href=\"#准备工作\" class=\"head",
+          "link": "https://cuiqingcai.com/3131738.html",
+          "publishedOn": "2026-12-12T19:15:38.000Z",
+          "wordCount": 1278,
+          "title": "创建 AceDataCloud 平台充值订单",
+          "imageUrl": null
+        },
         {
           "id": "https://cuiqingcai.com/3080782.html",
           "author": null,
@@ -300,36 +341,6 @@
           "publishedOn": "2026-12-01T19:17:25.000Z",
           "wordCount": 1411,
           "title": "VS Code + Serp MCP",
-          "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
-        },
-        {
-          "id": "https://cuiqingcai.com/3130567.html",
-          "author": null,
-          "description": "<p>Riffusion Tasks API 的主要功能是通过输入 Riffusion Audios Generation API 生成的任务ID来查询该任务的执行情况。</p>\n<p>本文档将详细介绍 Riffusion Tasks API 的对接说明，帮助您轻松集成并充分利用",
-          "link": "https://cuiqingcai.com/3130567.html",
-          "publishedOn": "2026-12-01T05:09:27.000Z",
-          "wordCount": 3116,
-          "title": "Riffusion Tasks API 的对接和使用",
-          "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
-        },
-        {
-          "id": "https://cuiqingcai.com/3095115.html",
-          "author": null,
-          "description": "<blockquote>\n  <p>这是一篇总览文章：<strong>把 Ace Data Cloud 提供的多个 MCP Server 一次性接到 Cursor</strong>，让你在写代码间隙可以直接生图、写歌、做视频、搜索网页、压短链，全部在编辑器里完成。</p>\n  <",
-          "link": "https://cuiqingcai.com/3095115.html",
-          "publishedOn": "2026-11-30T19:18:35.000Z",
-          "wordCount": 1655,
-          "title": "Cursor 对接 Ace Data Cloud MCP",
-          "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
-        },
-        {
-          "id": "https://cuiqingcai.com/3044054.html",
-          "author": null,
-          "description": "<p>OpenAI Tasks API 用于查询此前以 <strong>回调模式</strong> 提交到 OpenAI 图片接口的任务结果。当您无法等待同步 HTTP 响应、或希望事后再次查询任务时，请使用本接口。</p>\n<p>回调模式下，<strong>原始的图片接口在受理",
-          "link": "https://cuiqingcai.com/3044054.html",
-          "publishedOn": "2026-11-30T05:07:34.000Z",
-          "wordCount": 1630,
-          "title": "OpenAI Tasks API 接入与使用",
           "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
         }
       ]

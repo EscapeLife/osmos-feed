@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.escapelife.site/osmos-feed/index.html</id>
     <title>escapelife::feed</title>
-    <updated>2026-12-15T17:51:12.982Z</updated>
+    <updated>2026-12-16T10:44:18.022Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://www.escapelife.site/osmos-feed/index.html"/>
     <link rel="self" href="https://www.escapelife.site/osmos-feed/feed.atom"/>
@@ -268,17 +268,6 @@ AI时代，人类仍然需要对漏洞有一定了解...]]></summary>
         <link href="https://cuiqingcai.com/3267858.html"/>
         <updated>2026-12-02T19:17:38.000Z</updated>
         <summary type="html"><![CDATA[<p>OpenCode 官方 IDE Extension 支持 VS Code、Cursor、Windsurf、VSCodium 等编辑器，并复用 OpenCode 本地 runtime 与 Provider 配置。IDE 扩展复用本地 CLI Provider，但不同编辑器版本]]></summary>
-        <author>
-            <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[VS Code + Serp MCP]]></title>
-        <id>https://cuiqingcai.com/3181445.html</id>
-        <link href="https://cuiqingcai.com/3181445.html"/>
-        <updated>2026-12-01T19:17:25.000Z</updated>
-        <summary type="html"><![CDATA[<p>Copilot 很聪明，但它的知识有截止日期。你问它”Bun 1.2 的 <code>node:http2</code> 兼容性怎么样”，它可能会一本正经地编一个答案。</p>
-<p>现在有个办法：给 Copilot 接一个实时搜索引擎。你照常提问，Copilot 发现自己]]></summary>
         <author>
             <name>静觅</name>
         </author>

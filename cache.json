@@ -332,16 +332,6 @@
           "wordCount": 1282,
           "title": "OpenCode IDE Extension 接入 Ace Data Cloud",
           "imageUrl": null
-        },
-        {
-          "id": "https://cuiqingcai.com/3181445.html",
-          "author": null,
-          "description": "<p>Copilot 很聪明，但它的知识有截止日期。你问它”Bun 1.2 的 <code>node:http2</code> 兼容性怎么样”，它可能会一本正经地编一个答案。</p>\n<p>现在有个办法：给 Copilot 接一个实时搜索引擎。你照常提问，Copilot 发现自己",
-          "link": "https://cuiqingcai.com/3181445.html",
-          "publishedOn": "2026-12-01T19:17:25.000Z",
-          "wordCount": 1411,
-          "title": "VS Code + Serp MCP",
-          "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
         }
       ]
     },

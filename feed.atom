@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.escapelife.site/osmos-feed/index.html</id>
     <title>escapelife::feed</title>
-    <updated>2026-12-17T04:07:38.954Z</updated>
+    <updated>2026-12-18T03:29:56.278Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://www.escapelife.site/osmos-feed/index.html"/>
     <link rel="self" href="https://www.escapelife.site/osmos-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome]]></title>
+        <id>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html</id>
+        <link href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html"/>
+        <updated>2026-12-18T00:12:18.000Z</updated>
+        <summary type="html"><![CDATA[这里记录每周值得分享的科技内容，周五发布。...]]></summary>
+        <author>
+            <name>阮一峰的网络日志</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[友情维护]]></title>
         <id>https://frostming.com/2026/friendship/</id>
@@ -227,47 +237,6 @@ AI时代，人类仍然需要对漏洞有一定了解...]]></summary>
         <updated>2026-12-03T19:13:52.000Z</updated>
         <summary type="html"><![CDATA[<blockquote>
   <p>📘 <strong>完整指南</strong>：<a href="https://platform.acedata.cloud/documents/opencode-mcp-all" target="_blank" rel="noopener]]></summary>
-        <author>
-            <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hermes Agent 交互向导配置指南]]></title>
-        <id>https://cuiqingcai.com/3303332.html</id>
-        <link href="https://cuiqingcai.com/3303332.html"/>
-        <updated>2026-12-03T05:08:52.000Z</updated>
-        <summary type="html"><![CDATA[<h2 id="1-获取-API-Key"><a href="#1-获取-API-Key" class="headerlink" title="1. 获取 API Key"></a>1. 获取 API Key</h2>
-<p>打开 <a href="https://platfor]]></summary>
-        <author>
-            <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[比芯片更隐蔽的降维打击：未来 20 年定义中美博弈的核心战局，是“算力出口”]]></title>
-        <id>https://codechina.org/2026/12/ai-compute-exports</id>
-        <link href="https://codechina.org/2026/12/ai-compute-exports"/>
-        <updated>2026-12-03T03:22:19.000Z</updated>
-        <summary type="html"><![CDATA[系列阅读 Anthropic 史诗级上市 9000 亿美元的算力布局 算力出口与中美博弈（本文） 此文总结自我的视频《揭秘Anthropic的史诗级上市的背后，是财富神话还是人类...]]></summary>
-        <author>
-            <name>CodeChina · Tinyfool</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[不下牌桌，就还有机会]]></title>
-        <id>https://codechina.org/2026/12/article</id>
-        <link href="https://codechina.org/2026/12/article"/>
-        <updated>2026-12-03T02:01:20.000Z</updated>
-        <summary type="html"><![CDATA[今天，在公众号读到一个老朋友的文章，他说他要下牌桌了。前两天他就聊过AI时代和slop的问题。如今他似乎心灰意冷，另外本来也足够退休，所以要下牌桌了。我特别...]]></summary>
-        <author>
-            <name>CodeChina · Tinyfool</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenCode IDE Extension 接入 Ace Data Cloud]]></title>
-        <id>https://cuiqingcai.com/3267858.html</id>
-        <link href="https://cuiqingcai.com/3267858.html"/>
-        <updated>2026-12-02T19:17:38.000Z</updated>
-        <summary type="html"><![CDATA[<p>OpenCode 官方 IDE Extension 支持 VS Code、Cursor、Windsurf、VSCodium 等编辑器，并复用 OpenCode 本地 runtime 与 Provider 配置。IDE 扩展复用本地 CLI Provider，但不同编辑器版本]]></summary>
         <author>
             <name>静觅</name>
         </author>

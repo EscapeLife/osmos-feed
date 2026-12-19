@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.escapelife.site/osmos-feed/index.html</id>
     <title>escapelife::feed</title>
-    <updated>2026-12-18T03:29:56.278Z</updated>
+    <updated>2026-12-19T03:24:41.142Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://www.escapelife.site/osmos-feed/index.html"/>
     <link rel="self" href="https://www.escapelife.site/osmos-feed/feed.atom"/>
@@ -216,27 +216,6 @@ AI时代，人类仍然需要对漏洞有一定了解...]]></summary>
         <updated>2026-12-04T19:12:23.000Z</updated>
         <summary type="html"><![CDATA[<blockquote>
   <p>📘 <strong>完整指南</strong>：<a href="https://platform.acedata.cloud/documents/vscode-mcp-all" target="_blank" rel="noopener">]]></summary>
-        <author>
-            <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI]]></title>
-        <id>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html</id>
-        <link href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html"/>
-        <updated>2026-12-04T00:08:05.000Z</updated>
-        <summary type="html"><![CDATA[这里记录每周值得分享的科技内容，周五发布。...]]></summary>
-        <author>
-            <name>阮一峰的网络日志</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenCode 对接 Face Transform 面部转换 MCP]]></title>
-        <id>https://cuiqingcai.com/3354032.html</id>
-        <link href="https://cuiqingcai.com/3354032.html"/>
-        <updated>2026-12-03T19:13:52.000Z</updated>
-        <summary type="html"><![CDATA[<blockquote>
-  <p>📘 <strong>完整指南</strong>：<a href="https://platform.acedata.cloud/documents/opencode-mcp-all" target="_blank" rel="noopener]]></summary>
         <author>
             <name>静觅</name>
         </author>

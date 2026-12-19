@@ -36,16 +36,6 @@
           "wordCount": null,
           "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
           "imageUrl": null
-        },
-        {
-          "id": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
-          "author": null,
-          "description": "这里记录每周值得分享的科技内容，周五发布。...",
-          "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
-          "publishedOn": "2026-12-04T00:08:05.000Z",
-          "wordCount": null,
-          "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
-          "imageUrl": null
         }
       ]
     },
@@ -290,16 +280,6 @@
           "publishedOn": "2026-12-04T19:12:23.000Z",
           "wordCount": 1353,
           "title": "VS Code + Fish Audio MCP",
-          "imageUrl": null
-        },
-        {
-          "id": "https://cuiqingcai.com/3354032.html",
-          "author": null,
-          "description": "<blockquote>\n  <p>📘 <strong>完整指南</strong>：<a href=\"https://platform.acedata.cloud/documents/opencode-mcp-all\" target=\"_blank\" rel=\"noopener",
-          "link": "https://cuiqingcai.com/3354032.html",
-          "publishedOn": "2026-12-03T19:13:52.000Z",
-          "wordCount": 1314,
-          "title": "OpenCode 对接 Face Transform 面部转换 MCP",
           "imageUrl": null
         }
       ]

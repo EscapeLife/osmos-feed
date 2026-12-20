@@ -261,26 +261,6 @@
           "wordCount": 1653,
           "title": "Suno 上传参考音频 API 对接说明",
           "imageUrl": "https://cdn.acedata.cloud/uploads/0e1121d8-2c11-45f3-a5ae-ad52cc07bb77.jpg"
-        },
-        {
-          "id": "https://cuiqingcai.com/3475922.html",
-          "author": null,
-          "description": "<p>OpenAI MCP 把对话、Responses、图片、向量和音频能力放入同一次客户端连接。也可以在本地只启用 GPT Image 的五个工具。</p>\n<h2 id=\"连接托管服务\"><a href=\"#连接托管服务\" class=\"headerlink\" title=\"",
-          "link": "https://cuiqingcai.com/3475922.html",
-          "publishedOn": "2026-12-05T05:05:22.000Z",
-          "wordCount": 1456,
-          "title": "OpenAI MCP 对接指南",
-          "imageUrl": null
-        },
-        {
-          "id": "https://cuiqingcai.com/3440343.html",
-          "author": null,
-          "description": "<blockquote>\n  <p>📘 <strong>完整指南</strong>：<a href=\"https://platform.acedata.cloud/documents/vscode-mcp-all\" target=\"_blank\" rel=\"noopener\">",
-          "link": "https://cuiqingcai.com/3440343.html",
-          "publishedOn": "2026-12-04T19:12:23.000Z",
-          "wordCount": 1353,
-          "title": "VS Code + Fish Audio MCP",
-          "imageUrl": null
         }
       ]
     },

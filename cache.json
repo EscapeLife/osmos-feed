@@ -133,6 +133,76 @@
       "siteUrl": "/atom.xml",
       "articles": [
         {
+          "id": "https://cuiqingcai.com/2026122101.html",
+          "author": null,
+          "description": "<p><img src=\"https://cdn.acedata.cloud/uploads/blog/2026-12/guide-cn-blog-cover-16x9-60cfde9aa372.webp\" alt=\"一键搭自己的 AI 平台：用专属子站与礼品卡跑通变现手把手教程",
+          "link": "https://cuiqingcai.com/2026122101.html",
+          "publishedOn": "2026-12-20T16:46:36.000Z",
+          "wordCount": 1884,
+          "title": "想用 AI 赚钱却不知道怎么下手？已有人用这办法月入过万！手把手教程",
+          "imageUrl": "https://cdn.acedata.cloud/uploads/blog/2026-12/guide-cn-blog-cover-16x9-60cfde9aa372.webp"
+        },
+        {
+          "id": "https://cuiqingcai.com/3771917.html",
+          "author": null,
+          "description": "<blockquote>\n  <p>📘 <strong>完整指南</strong>：<a href=\"https://platform.acedata.cloud/documents/gemini-cli-mcp-all\" target=\"_blank\" rel=\"noopen",
+          "link": "https://cuiqingcai.com/3771917.html",
+          "publishedOn": "2026-12-20T05:05:17.000Z",
+          "wordCount": 1265,
+          "title": "Gemini CLI 对接 Seedream MCP",
+          "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
+        },
+        {
+          "id": "https://cuiqingcai.com/3649876.html",
+          "author": null,
+          "description": "<p>MiniMax H3 接受文字、图片、视频和音频参考，生成一段视频。根据手头的素材选择对应的工具，再用任务查询工具取回成片。</p>\n<h2 id=\"连接托管服务\"><a href=\"#连接托管服务\" class=\"headerlink\" title=\"连接托管服务\"></",
+          "link": "https://cuiqingcai.com/3649876.html",
+          "publishedOn": "2026-12-18T19:11:16.000Z",
+          "wordCount": 1427,
+          "title": "MiniMax H3 MCP 对接指南",
+          "imageUrl": null
+        },
+        {
+          "id": "https://cuiqingcai.com/3563504.html",
+          "author": null,
+          "description": "<p><code>POST /suno/availability</code> 接受一个资源 ID。查歌曲传 <code>audio_id</code>，查音色传 <code>persona_id</code>，两者必填其一。检查同步完成，需要 API Token，目前不扣 Cr",
+          "link": "https://cuiqingcai.com/3563504.html",
+          "publishedOn": "2026-12-17T19:11:44.000Z",
+          "wordCount": 1266,
+          "title": "Suno 音频和音色可用性检查 API",
+          "imageUrl": null
+        },
+        {
+          "id": "https://cuiqingcai.com/3512728.html",
+          "author": null,
+          "description": "<blockquote>\n  <p>📘 <strong>Overview</strong>：<a href=\"https://platform.acedata.cloud/documents/claude-code-mcp-all\" target=\"_blank\" rel=\"n",
+          "link": "https://cuiqingcai.com/3512728.html",
+          "publishedOn": "2026-12-17T05:05:28.000Z",
+          "wordCount": 1418,
+          "title": "Claude Code 对接 Luma MCP",
+          "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
+        },
+        {
+          "id": "https://cuiqingcai.com/3477083.html",
+          "author": null,
+          "description": "<blockquote>\n  <p>📘 <strong>Overview</strong>：<a href=\"https://platform.acedata.cloud/documents/claude-desktop-mcp-all\" target=\"_blank\" rel",
+          "link": "https://cuiqingcai.com/3477083.html",
+          "publishedOn": "2026-12-16T19:11:23.000Z",
+          "wordCount": 1302,
+          "title": "Claude Desktop 对接 Hailuo (MiniMax) MCP",
+          "imageUrl": null
+        },
+        {
+          "id": "https://cuiqingcai.com/3390676.html",
+          "author": null,
+          "description": "<p><a href=\"https://www.npmjs.com/package/@acedatacloud/sdk\" target=\"_blank\" rel=\"noopener\"><code>@acedatacloud/sdk</code></a> 是 Ace Data Cl",
+          "link": "https://cuiqingcai.com/3390676.html",
+          "publishedOn": "2026-12-15T19:11:16.000Z",
+          "wordCount": 2082,
+          "title": "TypeScript SDK 接入教程",
+          "imageUrl": null
+        },
+        {
           "id": "https://cuiqingcai.com/3304561.html",
           "author": null,
           "description": "<p>通过 <code>POST /magi/videos</code> 生成 4 至 30 秒的 1080p MP4 视频。默认带音轨，支持文字生成、首尾帧以及图片、视频和音频参考。生成时长按整数秒指定，默认为 5 秒。</p>\n<p>以下请求提交一段 4 秒短片，返回的 <c",
@@ -251,16 +321,6 @@
           "wordCount": 1550,
           "title": "Claude 对接 Veo MCP",
           "imageUrl": null
-        },
-        {
-          "id": "https://cuiqingcai.com/3526789.html",
-          "author": null,
-          "description": "<p>官网在 <a href=\"https://suno.com/create\" target=\"_blank\" rel=\"noopener\">Create</a> 选择 <strong>+ Audio → Upload</strong>，导入的素材可用于翻唱、续写或添加音轨。A",
-          "link": "https://cuiqingcai.com/3526789.html",
-          "publishedOn": "2026-12-05T19:13:09.000Z",
-          "wordCount": 1653,
-          "title": "Suno 上传参考音频 API 对接说明",
-          "imageUrl": "https://cdn.acedata.cloud/uploads/0e1121d8-2c11-45f3-a5ae-ad52cc07bb77.jpg"
         }
       ]
     },

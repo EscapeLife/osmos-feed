@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.escapelife.site/osmos-feed/index.html</id>
     <title>escapelife::feed</title>
-    <updated>2026-12-20T03:03:31.226Z</updated>
+    <updated>2026-12-21T03:26:47.926Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://www.escapelife.site/osmos-feed/index.html"/>
     <link rel="self" href="https://www.escapelife.site/osmos-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[想用 AI 赚钱却不知道怎么下手？已有人用这办法月入过万！手把手教程]]></title>
+        <id>https://cuiqingcai.com/2026122101.html</id>
+        <link href="https://cuiqingcai.com/2026122101.html"/>
+        <updated>2026-12-20T16:46:36.000Z</updated>
+        <summary type="html"><![CDATA[<p><img src="https://cdn.acedata.cloud/uploads/blog/2026-12/guide-cn-blog-cover-16x9-60cfde9aa372.webp" alt="一键搭自己的 AI 平台：用专属子站与礼品卡跑通变现手把手教程]]></summary>
+        <author>
+            <name>静觅</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Gemini CLI 对接 Seedream MCP]]></title>
+        <id>https://cuiqingcai.com/3771917.html</id>
+        <link href="https://cuiqingcai.com/3771917.html"/>
+        <updated>2026-12-20T05:05:17.000Z</updated>
+        <summary type="html"><![CDATA[<blockquote>
+  <p>📘 <strong>完整指南</strong>：<a href="https://platform.acedata.cloud/documents/gemini-cli-mcp-all" target="_blank" rel="noopen]]></summary>
+        <author>
+            <name>静觅</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MiniMax H3 MCP 对接指南]]></title>
+        <id>https://cuiqingcai.com/3649876.html</id>
+        <link href="https://cuiqingcai.com/3649876.html"/>
+        <updated>2026-12-18T19:11:16.000Z</updated>
+        <summary type="html"><![CDATA[<p>MiniMax H3 接受文字、图片、视频和音频参考，生成一段视频。根据手头的素材选择对应的工具，再用任务查询工具取回成片。</p>
+<h2 id="连接托管服务"><a href="#连接托管服务" class="headerlink" title="连接托管服务"></]]></summary>
+        <author>
+            <name>静觅</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome]]></title>
         <id>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html</id>
@@ -14,6 +46,48 @@
         <summary type="html"><![CDATA[这里记录每周值得分享的科技内容，周五发布。...]]></summary>
         <author>
             <name>阮一峰的网络日志</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Suno 音频和音色可用性检查 API]]></title>
+        <id>https://cuiqingcai.com/3563504.html</id>
+        <link href="https://cuiqingcai.com/3563504.html"/>
+        <updated>2026-12-17T19:11:44.000Z</updated>
+        <summary type="html"><![CDATA[<p><code>POST /suno/availability</code> 接受一个资源 ID。查歌曲传 <code>audio_id</code>，查音色传 <code>persona_id</code>，两者必填其一。检查同步完成，需要 API Token，目前不扣 Cr]]></summary>
+        <author>
+            <name>静觅</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claude Code 对接 Luma MCP]]></title>
+        <id>https://cuiqingcai.com/3512728.html</id>
+        <link href="https://cuiqingcai.com/3512728.html"/>
+        <updated>2026-12-17T05:05:28.000Z</updated>
+        <summary type="html"><![CDATA[<blockquote>
+  <p>📘 <strong>Overview</strong>：<a href="https://platform.acedata.cloud/documents/claude-code-mcp-all" target="_blank" rel="n]]></summary>
+        <author>
+            <name>静觅</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claude Desktop 对接 Hailuo (MiniMax) MCP]]></title>
+        <id>https://cuiqingcai.com/3477083.html</id>
+        <link href="https://cuiqingcai.com/3477083.html"/>
+        <updated>2026-12-16T19:11:23.000Z</updated>
+        <summary type="html"><![CDATA[<blockquote>
+  <p>📘 <strong>Overview</strong>：<a href="https://platform.acedata.cloud/documents/claude-desktop-mcp-all" target="_blank" rel]]></summary>
+        <author>
+            <name>静觅</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TypeScript SDK 接入教程]]></title>
+        <id>https://cuiqingcai.com/3390676.html</id>
+        <link href="https://cuiqingcai.com/3390676.html"/>
+        <updated>2026-12-15T19:11:16.000Z</updated>
+        <summary type="html"><![CDATA[<p><a href="https://www.npmjs.com/package/@acedatacloud/sdk" target="_blank" rel="noopener"><code>@acedatacloud/sdk</code></a> 是 Ace Data Cl]]></summary>
+        <author>
+            <name>静觅</name>
         </author>
     </entry>
     <entry>
@@ -184,16 +258,6 @@ AI时代，人类仍然需要对漏洞有一定了解...]]></summary>
         <updated>2026-12-06T19:14:54.000Z</updated>
         <summary type="html"><![CDATA[<blockquote>
   <p>📘 <strong>总览指南</strong>：<a href="https://platform.acedata.cloud/documents/claude-desktop-mcp-all" target="_blank" rel="no]]></summary>
-        <author>
-            <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Suno 上传参考音频 API 对接说明]]></title>
-        <id>https://cuiqingcai.com/3526789.html</id>
-        <link href="https://cuiqingcai.com/3526789.html"/>
-        <updated>2026-12-05T19:13:09.000Z</updated>
-        <summary type="html"><![CDATA[<p>官网在 <a href="https://suno.com/create" target="_blank" rel="noopener">Create</a> 选择 <strong>+ Audio → Upload</strong>，导入的素材可用于翻唱、续写或添加音轨。A]]></summary>
         <author>
             <name>静觅</name>
         </author>

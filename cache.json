@@ -133,6 +133,16 @@
       "siteUrl": "/atom.xml",
       "articles": [
         {
+          "id": "https://cuiqingcai.com/3822806.html",
+          "author": null,
+          "description": "<p>本文档主要介绍 ADSL Proxy API 操作的使用流程，利用它我们可以轻松提取 ADSL 的 IP 并且对 ADSL Proxy 添加 IP 白名单。</p>\n<h2 id=\"申请流程\"><a href=\"#申请流程\" class=\"headerlink\" title",
+          "link": "https://cuiqingcai.com/3822806.html",
+          "publishedOn": "2026-12-20T19:13:26.000Z",
+          "wordCount": 1828,
+          "title": "ADSL Proxy API 申请及使用",
+          "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
+        },
+        {
           "id": "https://cuiqingcai.com/2026122101.html",
           "author": null,
           "description": "<p><img src=\"https://cdn.acedata.cloud/uploads/blog/2026-12/guide-cn-blog-cover-16x9-60cfde9aa372.webp\" alt=\"一键搭自己的 AI 平台：用专属子站与礼品卡跑通变现手把手教程",
@@ -301,26 +311,6 @@
           "wordCount": 1294,
           "title": "Cline for VS Code 配置指南",
           "imageUrl": "https://cdn.acedata.cloud/8f356c2f1378.png"
-        },
-        {
-          "id": "https://cuiqingcai.com/3648851.html",
-          "author": null,
-          "description": "<p>SeeDream 是字节 Doubao 系的文生图 / 图生图模型，强在<strong>高分辨率</strong>和<strong>画面质感</strong>——出图能到 2K/4K，产品图、海报、商业级静物这类需要”看着就精致”的场景很合适。</p>\n<p>这篇讲怎么用",
-          "link": "https://cuiqingcai.com/3648851.html",
-          "publishedOn": "2026-12-07T05:07:31.000Z",
-          "wordCount": 1413,
-          "title": "SeeDream 图像生成 API：一次调用出高分辨率成图，附真实示例与成本",
-          "imageUrl": "https://cdn.acedata.cloud/assets/examples/seedream/db93b46e-c302-4676-8a11-63f0ba638a27-1c6f66f6b7e8.jpg"
-        },
-        {
-          "id": "https://cuiqingcai.com/3613294.html",
-          "author": null,
-          "description": "<blockquote>\n  <p>📘 <strong>总览指南</strong>：<a href=\"https://platform.acedata.cloud/documents/claude-desktop-mcp-all\" target=\"_blank\" rel=\"no",
-          "link": "https://cuiqingcai.com/3613294.html",
-          "publishedOn": "2026-12-06T19:14:54.000Z",
-          "wordCount": 1550,
-          "title": "Claude 对接 Veo MCP",
-          "imageUrl": null
         }
       ]
     },

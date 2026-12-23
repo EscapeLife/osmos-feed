@@ -82,6 +82,51 @@
             data-action="toggle-accordions"
             title="Click to toggle the day, Ctrl + click to toggle all."
           >
+            <time class="daily-heading-toggle__weekday js-offset-weekday" data-offset-date=2026-12-22 datetime="2026-12-22T09:17:15.000Z">2026-12-22</time>
+            <time class="daily-heading-toggle__date js-offset-date" data-offset-date=2026-12-22 datetime="2026-12-22T09:17:15.000Z"></time>
+          </button>
+        </h2>
+        <ul class="sources card">
+            <li class="card__section">
+              <section class="js-toggle-accordions-scope">
+                <h3 class="source-heading">
+                  <button
+                    class="source-heading__name"
+                    data-action="toggle-accordions"
+                    title="Click to toggle the source, Ctrl + click to toggle all."
+                  >云风的 BLOG</button>
+                  <a class="source-heading__link" href="https://blog.codingnow.com/">Open</a>
+                </h3>
+                <section class="articles-per-source">
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://blog.codingnow.com/2026/12/soluna.html"
+                        open
+                      >
+                        <summary class="article-expander__title">在 soluna 上的一些工作</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://blog.codingnow.com/2026/12/soluna.html">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>这两天可可流感发高烧，每周的英西攀岩本周就取消了（也因为好冷）。原本我在家玩 rimworld ，想试着飞船胜利一次，本来已经玩到终局阶段了，但这几天（照顾女儿之外的）时间突然就花在了 soluna 项目上，游戏也没打开。 我做 soluna 的原则是：如非必要、勿增功能。最近做修改，还是因为有新的同学在用（一个植物大战僵尸的复刻）。只有在实用中产生的需求，才值得推敲。去年我曾经想整合 nanovg 绘制矢量图，功能基本在本地都实现完了，但并没有推进正式仓库。主要是因为我当时还用不上，但这次就合并了类似的功能。 另外，最近推特上关于 sprite stacking 很火。它不算新技术，本质上就是用体素 voxel 方式用传统 2d 底层实现 3d 。因为有在 soluna 上实现 sprite stacking 的 demo 在做，所以，最近几天我们一起优化了对它的支持。...</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                </section>
+              </section>
+            </li>
+        </ul>
+      </section>
+      <section class="daily-content js-toggle-accordions-scope">
+        <h2 class="daily-heading">
+          <button
+            class="daily-heading-toggle"
+            data-action="toggle-accordions"
+            title="Click to toggle the day, Ctrl + click to toggle all."
+          >
             <time class="daily-heading-toggle__weekday js-offset-weekday" data-offset-date=2026-12-20 datetime="2026-12-20T19:13:26.000Z">2026-12-20</time>
             <time class="daily-heading-toggle__date js-offset-date" data-offset-date=2026-12-20 datetime="2026-12-20T19:13:26.000Z"></time>
           </button>
@@ -825,105 +870,6 @@ AI时代，人类仍然需要对漏洞有一定了解...</span>
                         </a>
                       </details>
                     </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://cuiqingcai.com/3735197.html"
-                        open
-                      >
-                        <summary class="article-expander__title">Cursor 对接 Hailuo (MiniMax) MCP</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://cuiqingcai.com/3735197.html">
-                          <div class="article-summary-box-inner media-object">
-                            <span class="media-object__text">
-                              <span>📘 Overview：&lt;a href&#x3D;&quot;https://platform.acedata.cloud/documents/cursor-mcp-all&quot; target&#x3D;&quot;_blank&quot; rel&#x3D;&quot;noopen</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;4
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                </section>
-              </section>
-            </li>
-            <li class="card__section">
-              <section class="js-toggle-accordions-scope">
-                <h3 class="source-heading">
-                  <button
-                    class="source-heading__name"
-                    data-action="toggle-accordions"
-                    title="Click to toggle the source, Ctrl + click to toggle all."
-                  >云风的 BLOG</button>
-                  <a class="source-heading__link" href="https://blog.codingnow.com/">Open</a>
-                </h3>
-                <section class="articles-per-source">
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://blog.codingnow.com/2026/12/proofread.html"
-                        open
-                      >
-                        <summary class="article-expander__title">利用本地模型校对错别字</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://blog.codingnow.com/2026/12/proofread.html">
-                          <div class="article-summary-box-inner media-object">
-                            <span class="media-object__text">
-                              <span>我写 blog 时经常出现错别字，一些读者也在留言中提醒我改过来。 今天打算写一篇关于最近玩的游戏体验的 blog ，动笔之前想到其实我可以借助 ollama 的本地模型帮我校对一下错别字。有上次用本地模型做 ocr 的经验，我花半天时间写了个小工具。 这次想学点新东西。研究了一下 ollama 利用 Structured Outputs（结构化输出） 实现的 Constrained Decoding 。因为规范了输出格式，才好把模型处理的结果交给程序脚本做进一步自动化处理。...</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                </section>
-              </section>
-            </li>
-        </ul>
-      </section>
-      <section class="daily-content js-toggle-accordions-scope">
-        <h2 class="daily-heading">
-          <button
-            class="daily-heading-toggle"
-            data-action="toggle-accordions"
-            title="Click to toggle the day, Ctrl + click to toggle all."
-          >
-            <time class="daily-heading-toggle__weekday js-offset-weekday" data-offset-date=2026-12-07 datetime="2026-12-07T19:12:46.000Z">2026-12-07</time>
-            <time class="daily-heading-toggle__date js-offset-date" data-offset-date=2026-12-07 datetime="2026-12-07T19:12:46.000Z"></time>
-          </button>
-        </h2>
-        <ul class="sources card">
-            <li class="card__section">
-              <section class="js-toggle-accordions-scope">
-                <h3 class="source-heading">
-                  <button
-                    class="source-heading__name"
-                    data-action="toggle-accordions"
-                    title="Click to toggle the source, Ctrl + click to toggle all."
-                  >静觅</button>
-                  <a class="source-heading__link" href="/atom.xml">Open</a>
-                </h3>
-                <section class="articles-per-source">
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://cuiqingcai.com/3699566.html"
-                        open
-                      >
-                        <summary class="article-expander__title">Cline for VS Code 配置指南</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://cuiqingcai.com/3699566.html">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://cdn.acedata.cloud/8f356c2f1378.png" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>1. 获取 API Key
-在&lt;a href&#x3D;&quot;https://platform.</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;4
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
                 </section>
               </section>
             </li>
@@ -931,8 +877,8 @@ AI时代，人类仍然需要对漏洞有一定了解...</span>
       </section>
 
     <footer>
-      <a class="footer-link" href="https://github.com/EscapeLife/osmos-feed/actions/runs/50976970888">
-        <time id="build-timestamp" datetime="2026-12-22T05:01:30.020Z">2026-12-22T05:01:30.020Z</time>
+      <a class="footer-link" href="https://github.com/EscapeLife/osmos-feed/actions/runs/51245394202">
+        <time id="build-timestamp" datetime="2026-12-23T04:17:38.964Z">2026-12-23T04:17:38.964Z</time>
       </a>
       <a class="footer-link" href="https://github.com/osmoscraft/osmosfeed">osmosfeed 1.15.1</a>
     </footer>

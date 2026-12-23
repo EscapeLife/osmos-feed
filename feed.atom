@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.escapelife.site/osmos-feed/index.html</id>
     <title>escapelife::feed</title>
-    <updated>2026-12-22T05:01:30.039Z</updated>
+    <updated>2026-12-23T04:17:38.991Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://www.escapelife.site/osmos-feed/index.html"/>
     <link rel="self" href="https://www.escapelife.site/osmos-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[在 soluna 上的一些工作]]></title>
+        <id>https://blog.codingnow.com/2026/12/soluna.html</id>
+        <link href="https://blog.codingnow.com/2026/12/soluna.html"/>
+        <updated>2026-12-22T09:17:15.000Z</updated>
+        <summary type="html"><![CDATA[这两天可可流感发高烧，每周的英西攀岩本周就取消了（也因为好冷）。原本我在家玩 rimworld ，想试着飞船胜利一次，本来已经玩到终局阶段了，但这几天（照顾女儿之外的）时间突然就花在了 soluna 项目上，游戏也没打开。 我做 soluna 的原则是：如非必要、勿增功能。最近做修改，还是因为有新的同学在用（一个植物大战僵尸的复刻）。只有在实用中产生的需求，才值得推敲。去年我曾经想整合 nanovg 绘制矢量图，功能基本在本地都实现完了，但并没有推进正式仓库。主要是因为我当时还用不上，但这次就合并了类似的功能。 另外，最近推特上关于 sprite stacking 很火。它不算新技术，本质上就是用体素 voxel 方式用传统 2d 底层实现 3d 。因为有在 soluna 上实现 sprite stacking 的 demo 在做，所以，最近几天我们一起优化了对它的支持。...]]></summary>
+        <author>
+            <name>云风的 BLOG</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ADSL Proxy API 申请及使用]]></title>
         <id>https://cuiqingcai.com/3822806.html</id>
@@ -215,38 +225,6 @@ AI时代，人类仍然需要对漏洞有一定了解...]]></summary>
         <updated>2026-12-08T19:15:37.000Z</updated>
         <summary type="html"><![CDATA[<p>本文将介绍一种 hCaptcha 图像识别 API 对接说明，它可以通过用户输入识别的内容和 hCaptcha验证码图像，最后返回需要点击的小图像的坐标，完成验证。</p>
 <h2 id="申请流程"><a href="#申请流程" class="headerlink" t]]></summary>
-        <author>
-            <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[利用本地模型校对错别字]]></title>
-        <id>https://blog.codingnow.com/2026/12/proofread.html</id>
-        <link href="https://blog.codingnow.com/2026/12/proofread.html"/>
-        <updated>2026-12-08T10:11:22.000Z</updated>
-        <summary type="html"><![CDATA[我写 blog 时经常出现错别字，一些读者也在留言中提醒我改过来。 今天打算写一篇关于最近玩的游戏体验的 blog ，动笔之前想到其实我可以借助 ollama 的本地模型帮我校对一下错别字。有上次用本地模型做 ocr 的经验，我花半天时间写了个小工具。 这次想学点新东西。研究了一下 ollama 利用 Structured Outputs（结构化输出） 实现的 Constrained Decoding 。因为规范了输出格式，才好把模型处理的结果交给程序脚本做进一步自动化处理。...]]></summary>
-        <author>
-            <name>云风的 BLOG</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cursor 对接 Hailuo (MiniMax) MCP]]></title>
-        <id>https://cuiqingcai.com/3735197.html</id>
-        <link href="https://cuiqingcai.com/3735197.html"/>
-        <updated>2026-12-08T05:06:37.000Z</updated>
-        <summary type="html"><![CDATA[<blockquote>
-  <p>📘 <strong>Overview</strong>：<a href="https://platform.acedata.cloud/documents/cursor-mcp-all" target="_blank" rel="noopen]]></summary>
-        <author>
-            <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cline for VS Code 配置指南]]></title>
-        <id>https://cuiqingcai.com/3699566.html</id>
-        <link href="https://cuiqingcai.com/3699566.html"/>
-        <updated>2026-12-07T19:12:46.000Z</updated>
-        <summary type="html"><![CDATA[<h2 id="1-获取-API-Key"><a href="#1-获取-API-Key" class="headerlink" title="1. 获取 API Key"></a>1. 获取 API Key</h2>
-<p>在<a href="https://platform.]]></summary>
         <author>
             <name>静觅</name>
         </author>

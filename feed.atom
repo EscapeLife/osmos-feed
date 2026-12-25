@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.escapelife.site/osmos-feed/index.html</id>
     <title>escapelife::feed</title>
-    <updated>2026-12-24T04:25:02.676Z</updated>
+    <updated>2026-12-25T04:03:19.938Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://www.escapelife.site/osmos-feed/index.html"/>
     <link rel="self" href="https://www.escapelife.site/osmos-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[科技爱好者周刊（第 425 期）：数学末日]]></title>
+        <id>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html</id>
+        <link href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html"/>
+        <updated>2026-12-25T00:21:46.000Z</updated>
+        <summary type="html"><![CDATA[这里记录每周值得分享的科技内容，周五发布。...]]></summary>
+        <author>
+            <name>阮一峰的网络日志</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[在 soluna 上的一些工作]]></title>
         <id>https://blog.codingnow.com/2026/12/soluna.html</id>
@@ -205,17 +215,6 @@
   <p>📘 <strong>完整指南</strong>：<a href="https://platform.acedata.cloud/documents/vscode-mcp-all" target="_blank" rel="noopener">]]></summary>
         <author>
             <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[NemesIIS（CVE-2026-142748）漏洞简析]]></title>
-        <id>https://www.leavesongs.com/PENETRATION/nemes-iis-analysis.html</id>
-        <link href="https://www.leavesongs.com/PENETRATION/nemes-iis-analysis.html"/>
-        <updated>2026-12-10T11:30:00.000Z</updated>
-        <summary type="html"><![CDATA[NemesIIS（CVE-2026-142748）是 ASP.NET（.NET Framework 版）动态编译流程中的一个代码注入漏洞，未经认证的攻击者只需发送一个经过精心构造的 GET 请求，就能在默认安装的 IIS 服务器上以应用池账号的权限执行任意代码。而且这完全是一个逻辑漏洞，不需要任何二进制相关的利用技巧，所以利用成本非常低，成功率又很高。
-AI时代，人类仍然需要对漏洞有一定了解...]]></summary>
-        <author>
-            <name>phithon</name>
         </author>
     </entry>
 </feed>

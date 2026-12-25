@@ -18,6 +18,16 @@
       "siteUrl": "http://www.ruanyifeng.com/blog/",
       "articles": [
         {
+          "id": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
+          "author": null,
+          "description": "这里记录每周值得分享的科技内容，周五发布。...",
+          "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
+          "publishedOn": "2026-12-25T00:21:46.000Z",
+          "wordCount": null,
+          "title": "科技爱好者周刊（第 425 期）：数学末日",
+          "imageUrl": null
+        },
+        {
           "id": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
           "author": null,
           "description": "这里记录每周值得分享的科技内容，周五发布。...",
@@ -294,18 +304,7 @@
       "title": "离别歌",
       "feedUrl": "https://www.leavesongs.com/feed",
       "siteUrl": "https://www.leavesongs.com",
-      "articles": [
-        {
-          "id": "https://www.leavesongs.com/PENETRATION/nemes-iis-analysis.html",
-          "author": "phithon",
-          "description": "NemesIIS（CVE-2026-142748）是 ASP.NET（.NET Framework 版）动态编译流程中的一个代码注入漏洞，未经认证的攻击者只需发送一个经过精心构造的 GET 请求，就能在默认安装的 IIS 服务器上以应用池账号的权限执行任意代码。而且这完全是一个逻辑漏洞，不需要任何二进制相关的利用技巧，所以利用成本非常低，成功率又很高。\nAI时代，人类仍然需要对漏洞有一定了解...",
-          "link": "https://www.leavesongs.com/PENETRATION/nemes-iis-analysis.html",
-          "publishedOn": "2026-12-10T11:30:00.000Z",
-          "wordCount": 618,
-          "title": "NemesIIS（CVE-2026-142748）漏洞简析",
-          "imageUrl": null
-        }
-      ]
+      "articles": []
     },
     {
       "title": "Reimu's blog",

@@ -36,16 +36,6 @@
           "wordCount": null,
           "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
           "imageUrl": null
-        },
-        {
-          "id": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
-          "author": null,
-          "description": "这里记录每周值得分享的科技内容，周五发布。...",
-          "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
-          "publishedOn": "2026-12-10T23:55:00.000Z",
-          "wordCount": null,
-          "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
-          "imageUrl": null
         }
       ]
     },
@@ -280,16 +270,6 @@
           "publishedOn": "2026-12-11T19:14:51.000Z",
           "wordCount": 1315,
           "title": "查询 Tripo 模型任务",
-          "imageUrl": null
-        },
-        {
-          "id": "https://cuiqingcai.com/3958984.html",
-          "author": null,
-          "description": "<blockquote>\n  <p>📘 <strong>完整指南</strong>：<a href=\"https://platform.acedata.cloud/documents/vscode-mcp-all\" target=\"_blank\" rel=\"noopener\">",
-          "link": "https://cuiqingcai.com/3958984.html",
-          "publishedOn": "2026-12-10T19:16:24.000Z",
-          "wordCount": 1431,
-          "title": "VS Code + Wan MCP",
           "imageUrl": null
         }
       ]

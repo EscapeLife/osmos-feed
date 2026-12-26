@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.escapelife.site/osmos-feed/index.html</id>
     <title>escapelife::feed</title>
-    <updated>2026-12-25T04:03:19.938Z</updated>
+    <updated>2026-12-26T04:01:24.644Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://www.escapelife.site/osmos-feed/index.html"/>
     <link rel="self" href="https://www.escapelife.site/osmos-feed/feed.atom"/>
@@ -192,27 +192,6 @@
         <link href="https://cuiqingcai.com/3045291.html"/>
         <updated>2026-12-11T19:14:51.000Z</updated>
         <summary type="html"><![CDATA[<p>凭 AceDataCloud Token 调用 <code>POST /tripo/tasks</code>。查询免费，使用与生成相同的账号。单笔用 <code>id</code> 或 <code>trace_id</code>，<code>action</code> 默认]]></summary>
-        <author>
-            <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[科技爱好者周刊（第 423 期）：密码学发生了什么事]]></title>
-        <id>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html</id>
-        <link href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html"/>
-        <updated>2026-12-10T23:55:00.000Z</updated>
-        <summary type="html"><![CDATA[这里记录每周值得分享的科技内容，周五发布。...]]></summary>
-        <author>
-            <name>阮一峰的网络日志</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[VS Code + Wan MCP]]></title>
-        <id>https://cuiqingcai.com/3958984.html</id>
-        <link href="https://cuiqingcai.com/3958984.html"/>
-        <updated>2026-12-10T19:16:24.000Z</updated>
-        <summary type="html"><![CDATA[<blockquote>
-  <p>📘 <strong>完整指南</strong>：<a href="https://platform.acedata.cloud/documents/vscode-mcp-all" target="_blank" rel="noopener">]]></summary>
         <author>
             <name>静觅</name>
         </author>

@@ -251,26 +251,6 @@
           "wordCount": 1278,
           "title": "创建 AceDataCloud 平台充值订单",
           "imageUrl": null
-        },
-        {
-          "id": "https://cuiqingcai.com/3080782.html",
-          "author": null,
-          "description": "<p>Tripo 3D MCP 可以根据文字、单图或多视图生成 3D 模型，再为模型贴图、转换格式、绑定骨骼或应用动作。后续处理需要用到模型资产 ID。</p>\n<h2 id=\"连接托管服务\"><a href=\"#连接托管服务\" class=\"headerlink\" title=",
-          "link": "https://cuiqingcai.com/3080782.html",
-          "publishedOn": "2026-12-12T05:06:22.000Z",
-          "wordCount": 1437,
-          "title": "Tripo 3D MCP 对接指南",
-          "imageUrl": null
-        },
-        {
-          "id": "https://cuiqingcai.com/3045291.html",
-          "author": null,
-          "description": "<p>凭 AceDataCloud Token 调用 <code>POST /tripo/tasks</code>。查询免费，使用与生成相同的账号。单笔用 <code>id</code> 或 <code>trace_id</code>，<code>action</code> 默认",
-          "link": "https://cuiqingcai.com/3045291.html",
-          "publishedOn": "2026-12-11T19:14:51.000Z",
-          "wordCount": 1315,
-          "title": "查询 Tripo 模型任务",
-          "imageUrl": null
         }
       ]
     },

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.escapelife.site/osmos-feed/index.html</id>
     <title>escapelife::feed</title>
-    <updated>2026-12-28T04:08:53.466Z</updated>
+    <updated>2026-12-29T05:29:03.212Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://www.escapelife.site/osmos-feed/index.html"/>
     <link rel="self" href="https://www.escapelife.site/osmos-feed/feed.atom"/>
@@ -148,17 +148,6 @@
         <updated>2026-12-14T19:16:01.000Z</updated>
         <summary type="html"><![CDATA[<p>通过 <code>POST /magi/videos</code> 生成 4 至 30 秒的 1080p MP4 视频。默认带音轨，支持文字生成、首尾帧以及图片、视频和音频参考。生成时长按整数秒指定，默认为 5 秒。</p>
 <p>以下请求提交一段 4 秒短片，返回的 <c]]></summary>
-        <author>
-            <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Claude 对接 Flux MCP]]></title>
-        <id>https://cuiqingcai.com/3218280.html</id>
-        <link href="https://cuiqingcai.com/3218280.html"/>
-        <updated>2026-12-13T19:18:00.000Z</updated>
-        <summary type="html"><![CDATA[<blockquote>
-  <p>📘 <strong>总览指南</strong>：<a href="https://platform.acedata.cloud/documents/claude-desktop-mcp-all" target="_blank" rel="no]]></summary>
         <author>
             <name>静觅</name>
         </author>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.escapelife.site/osmos-feed/index.html</id>
     <title>escapelife::feed</title>
-    <updated>2026-12-29T05:29:03.212Z</updated>
+    <updated>2026-12-30T04:27:19.721Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://www.escapelife.site/osmos-feed/index.html"/>
     <link rel="self" href="https://www.escapelife.site/osmos-feed/feed.atom"/>
@@ -127,27 +127,6 @@
         <link href="https://cuiqingcai.com/3390676.html"/>
         <updated>2026-12-15T19:11:16.000Z</updated>
         <summary type="html"><![CDATA[<p><a href="https://www.npmjs.com/package/@acedatacloud/sdk" target="_blank" rel="noopener"><code>@acedatacloud/sdk</code></a> 是 Ace Data Cl]]></summary>
-        <author>
-            <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[友情维护]]></title>
-        <id>https://frostming.com/2026/friendship/</id>
-        <link href="https://frostming.com/posts/2026/friendship/"/>
-        <updated>2026-12-15T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Frost Ming's personal blog]]></summary>
-        <author>
-            <name>Frost's Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[MAGI-2 视频生成]]></title>
-        <id>https://cuiqingcai.com/3304561.html</id>
-        <link href="https://cuiqingcai.com/3304561.html"/>
-        <updated>2026-12-14T19:16:01.000Z</updated>
-        <summary type="html"><![CDATA[<p>通过 <code>POST /magi/videos</code> 生成 4 至 30 秒的 1080p MP4 视频。默认带音轨，支持文字生成、首尾帧以及图片、视频和音频参考。生成时长按整数秒指定，默认为 5 秒。</p>
-<p>以下请求提交一段 4 秒短片，返回的 <c]]></summary>
         <author>
             <name>静觅</name>
         </author>

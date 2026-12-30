@@ -73,18 +73,7 @@
       "title": "Frost's Blog",
       "feedUrl": "https://frostming.com/feed.xml",
       "siteUrl": "https://frostming.com/",
-      "articles": [
-        {
-          "id": "https://frostming.com/2026/friendship/",
-          "author": null,
-          "description": "Frost Ming's personal blog",
-          "link": "https://frostming.com/posts/2026/friendship/",
-          "publishedOn": "2026-12-15T00:00:00.000Z",
-          "wordCount": 640,
-          "title": "友情维护",
-          "imageUrl": "https://frostming.com/og/2026/friendship.png"
-        }
-      ]
+      "articles": []
     },
     {
       "title": "Posts on Jiayuan Thoughts",
@@ -220,16 +209,6 @@
           "publishedOn": "2026-12-15T19:11:16.000Z",
           "wordCount": 2082,
           "title": "TypeScript SDK 接入教程",
-          "imageUrl": null
-        },
-        {
-          "id": "https://cuiqingcai.com/3304561.html",
-          "author": null,
-          "description": "<p>通过 <code>POST /magi/videos</code> 生成 4 至 30 秒的 1080p MP4 视频。默认带音轨，支持文字生成、首尾帧以及图片、视频和音频参考。生成时长按整数秒指定，默认为 5 秒。</p>\n<p>以下请求提交一段 4 秒短片，返回的 <c",
-          "link": "https://cuiqingcai.com/3304561.html",
-          "publishedOn": "2026-12-14T19:16:01.000Z",
-          "wordCount": 1241,
-          "title": "MAGI-2 视频生成",
           "imageUrl": null
         }
       ]

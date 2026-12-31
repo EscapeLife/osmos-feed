@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.escapelife.site/osmos-feed/index.html</id>
     <title>escapelife::feed</title>
-    <updated>2026-12-30T04:27:19.721Z</updated>
+    <updated>2026-12-31T04:36:56.646Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://www.escapelife.site/osmos-feed/index.html"/>
     <link rel="self" href="https://www.escapelife.site/osmos-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[昨天，跟我同岁的他死了]]></title>
+        <id>https://codechina.org/2026/12/article-2</id>
+        <link href="https://codechina.org/2026/12/article-2"/>
+        <updated>2026-12-30T05:26:49.000Z</updated>
+        <summary type="html"><![CDATA[昨天刷新闻的时候，才知道谭秦东死了。说实话，鸿茅药酒事件在我的记忆里早就淡忘了，这件事情已经快过去10年了。当时我在微博的账号还有60万粉丝，我当时也一定...]]></summary>
+        <author>
+            <name>CodeChina · Tinyfool</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[数学直觉]]></title>
         <id>https://blog.codingnow.com/2026/12/intuitive_feel_for_math.html</id>
@@ -117,16 +127,6 @@
         <updated>2026-12-16T19:11:23.000Z</updated>
         <summary type="html"><![CDATA[<blockquote>
   <p>📘 <strong>Overview</strong>：<a href="https://platform.acedata.cloud/documents/claude-desktop-mcp-all" target="_blank" rel]]></summary>
-        <author>
-            <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[TypeScript SDK 接入教程]]></title>
-        <id>https://cuiqingcai.com/3390676.html</id>
-        <link href="https://cuiqingcai.com/3390676.html"/>
-        <updated>2026-12-15T19:11:16.000Z</updated>
-        <summary type="html"><![CDATA[<p><a href="https://www.npmjs.com/package/@acedatacloud/sdk" target="_blank" rel="noopener"><code>@acedatacloud/sdk</code></a> 是 Ace Data Cl]]></summary>
         <author>
             <name>静觅</name>
         </author>

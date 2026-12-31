@@ -49,7 +49,18 @@
       "title": "CodeChina · Tinyfool",
       "feedUrl": "http://feeds.feedburner.com/Tinyfoolblog",
       "siteUrl": "https://codechina.org",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://codechina.org/2026/12/article-2",
+          "author": null,
+          "description": "昨天刷新闻的时候，才知道谭秦东死了。说实话，鸿茅药酒事件在我的记忆里早就淡忘了，这件事情已经快过去10年了。当时我在微博的账号还有60万粉丝，我当时也一定...",
+          "link": "https://codechina.org/2026/12/article-2",
+          "publishedOn": "2026-12-30T05:26:49.000Z",
+          "wordCount": 66,
+          "title": "昨天，跟我同岁的他死了",
+          "imageUrl": "https://codechina.org/storage/images/f8/f8919f092592a4fa7109b67267a50ff644d6b93d8c18c3ed91405662e259486d.webp"
+        }
+      ]
     },
     {
       "title": "卡瓦邦噶！",
@@ -199,16 +210,6 @@
           "publishedOn": "2026-12-16T19:11:23.000Z",
           "wordCount": 1302,
           "title": "Claude Desktop 对接 Hailuo (MiniMax) MCP",
-          "imageUrl": null
-        },
-        {
-          "id": "https://cuiqingcai.com/3390676.html",
-          "author": null,
-          "description": "<p><a href=\"https://www.npmjs.com/package/@acedatacloud/sdk\" target=\"_blank\" rel=\"noopener\"><code>@acedatacloud/sdk</code></a> 是 Ace Data Cl",
-          "link": "https://cuiqingcai.com/3390676.html",
-          "publishedOn": "2026-12-15T19:11:16.000Z",
-          "wordCount": 2082,
-          "title": "TypeScript SDK 接入教程",
           "imageUrl": null
         }
       ]

@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.escapelife.site/osmos-feed/index.html</id>
     <title>escapelife::feed</title>
-    <updated>2026-12-31T04:36:56.646Z</updated>
+    <updated>2027-01-01T04:52:09.004Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://www.escapelife.site/osmos-feed/index.html"/>
     <link rel="self" href="https://www.escapelife.site/osmos-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[AI带来的内容生产过剩时代已经来临了]]></title>
+        <id>https://codechina.org/2026/12/ai</id>
+        <link href="https://codechina.org/2026/12/ai"/>
+        <updated>2026-12-31T04:39:13.000Z</updated>
+        <summary type="html"><![CDATA[2022年年底，ChatGPT 才发布，到现在也才短短的4年时间。事实上，整个 AIGC 已经彻底地改变了人类的生活。当然整个社会不同的阶层不同角色的体感是不同的。就像...]]></summary>
+        <author>
+            <name>CodeChina · Tinyfool</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI 时代，我成为了 0.5 × 工程师]]></title>
+        <id>https://frostming.com/2026/ai-2026/</id>
+        <link href="https://frostming.com/posts/2026/ai-2026/"/>
+        <updated>2026-12-31T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Frost Ming's personal blog]]></summary>
+        <author>
+            <name>Frost's Blog</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[昨天，跟我同岁的他死了]]></title>
         <id>https://codechina.org/2026/12/article-2</id>
@@ -105,28 +125,6 @@
         <link href="https://cuiqingcai.com/3563504.html"/>
         <updated>2026-12-17T19:11:44.000Z</updated>
         <summary type="html"><![CDATA[<p><code>POST /suno/availability</code> 接受一个资源 ID。查歌曲传 <code>audio_id</code>，查音色传 <code>persona_id</code>，两者必填其一。检查同步完成，需要 API Token，目前不扣 Cr]]></summary>
-        <author>
-            <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Claude Code 对接 Luma MCP]]></title>
-        <id>https://cuiqingcai.com/3512728.html</id>
-        <link href="https://cuiqingcai.com/3512728.html"/>
-        <updated>2026-12-17T05:05:28.000Z</updated>
-        <summary type="html"><![CDATA[<blockquote>
-  <p>📘 <strong>Overview</strong>：<a href="https://platform.acedata.cloud/documents/claude-code-mcp-all" target="_blank" rel="n]]></summary>
-        <author>
-            <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Claude Desktop 对接 Hailuo (MiniMax) MCP]]></title>
-        <id>https://cuiqingcai.com/3477083.html</id>
-        <link href="https://cuiqingcai.com/3477083.html"/>
-        <updated>2026-12-16T19:11:23.000Z</updated>
-        <summary type="html"><![CDATA[<blockquote>
-  <p>📘 <strong>Overview</strong>：<a href="https://platform.acedata.cloud/documents/claude-desktop-mcp-all" target="_blank" rel]]></summary>
         <author>
             <name>静觅</name>
         </author>

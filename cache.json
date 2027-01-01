@@ -51,6 +51,16 @@
       "siteUrl": "https://codechina.org",
       "articles": [
         {
+          "id": "https://codechina.org/2026/12/ai",
+          "author": null,
+          "description": "2022年年底，ChatGPT 才发布，到现在也才短短的4年时间。事实上，整个 AIGC 已经彻底地改变了人类的生活。当然整个社会不同的阶层不同角色的体感是不同的。就像...",
+          "link": "https://codechina.org/2026/12/ai",
+          "publishedOn": "2026-12-31T04:39:13.000Z",
+          "wordCount": 133,
+          "title": "AI带来的内容生产过剩时代已经来临了",
+          "imageUrl": "https://codechina.org/storage/images/8a/8a045be2b22460fdd2f3f4e5d1d2a857a9f02eb373d23f69783466066eb10da7.webp"
+        },
+        {
           "id": "https://codechina.org/2026/12/article-2",
           "author": null,
           "description": "昨天刷新闻的时候，才知道谭秦东死了。说实话，鸿茅药酒事件在我的记忆里早就淡忘了，这件事情已经快过去10年了。当时我在微博的账号还有60万粉丝，我当时也一定...",
@@ -84,7 +94,18 @@
       "title": "Frost's Blog",
       "feedUrl": "https://frostming.com/feed.xml",
       "siteUrl": "https://frostming.com/",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://frostming.com/2026/ai-2026/",
+          "author": null,
+          "description": "Frost Ming's personal blog",
+          "link": "https://frostming.com/posts/2026/ai-2026/",
+          "publishedOn": "2026-12-31T00:00:00.000Z",
+          "wordCount": 747,
+          "title": "AI 时代，我成为了 0.5 × 工程师",
+          "imageUrl": "https://frostming.com/og/2026/ai-2026.png"
+        }
+      ]
     },
     {
       "title": "Posts on Jiayuan Thoughts",
@@ -190,26 +211,6 @@
           "publishedOn": "2026-12-17T19:11:44.000Z",
           "wordCount": 1266,
           "title": "Suno 音频和音色可用性检查 API",
-          "imageUrl": null
-        },
-        {
-          "id": "https://cuiqingcai.com/3512728.html",
-          "author": null,
-          "description": "<blockquote>\n  <p>📘 <strong>Overview</strong>：<a href=\"https://platform.acedata.cloud/documents/claude-code-mcp-all\" target=\"_blank\" rel=\"n",
-          "link": "https://cuiqingcai.com/3512728.html",
-          "publishedOn": "2026-12-17T05:05:28.000Z",
-          "wordCount": 1418,
-          "title": "Claude Code 对接 Luma MCP",
-          "imageUrl": "https://cdn.acedata.cloud/dvc3cg.jpg"
-        },
-        {
-          "id": "https://cuiqingcai.com/3477083.html",
-          "author": null,
-          "description": "<blockquote>\n  <p>📘 <strong>Overview</strong>：<a href=\"https://platform.acedata.cloud/documents/claude-desktop-mcp-all\" target=\"_blank\" rel",
-          "link": "https://cuiqingcai.com/3477083.html",
-          "publishedOn": "2026-12-16T19:11:23.000Z",
-          "wordCount": 1302,
-          "title": "Claude Desktop 对接 Hailuo (MiniMax) MCP",
           "imageUrl": null
         }
       ]

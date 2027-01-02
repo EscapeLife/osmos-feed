@@ -26,16 +26,6 @@
           "wordCount": null,
           "title": "科技爱好者周刊（第 425 期）：数学末日",
           "imageUrl": null
-        },
-        {
-          "id": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
-          "author": null,
-          "description": "这里记录每周值得分享的科技内容，周五发布。...",
-          "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
-          "publishedOn": "2026-12-18T00:12:18.000Z",
-          "wordCount": null,
-          "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
-          "imageUrl": null
         }
       ]
     },
@@ -201,16 +191,6 @@
           "publishedOn": "2026-12-18T19:11:16.000Z",
           "wordCount": 1427,
           "title": "MiniMax H3 MCP 对接指南",
-          "imageUrl": null
-        },
-        {
-          "id": "https://cuiqingcai.com/3563504.html",
-          "author": null,
-          "description": "<p><code>POST /suno/availability</code> 接受一个资源 ID。查歌曲传 <code>audio_id</code>，查音色传 <code>persona_id</code>，两者必填其一。检查同步完成，需要 API Token，目前不扣 Cr",
-          "link": "https://cuiqingcai.com/3563504.html",
-          "publishedOn": "2026-12-17T19:11:44.000Z",
-          "wordCount": 1266,
-          "title": "Suno 音频和音色可用性检查 API",
           "imageUrl": null
         }
       ]

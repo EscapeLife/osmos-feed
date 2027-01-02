@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.escapelife.site/osmos-feed/index.html</id>
     <title>escapelife::feed</title>
-    <updated>2027-01-01T04:52:09.004Z</updated>
+    <updated>2027-01-02T04:21:54.696Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://www.escapelife.site/osmos-feed/index.html"/>
     <link rel="self" href="https://www.escapelife.site/osmos-feed/feed.atom"/>
@@ -105,26 +105,6 @@
         <updated>2026-12-18T19:11:16.000Z</updated>
         <summary type="html"><![CDATA[<p>MiniMax H3 接受文字、图片、视频和音频参考，生成一段视频。根据手头的素材选择对应的工具，再用任务查询工具取回成片。</p>
 <h2 id="连接托管服务"><a href="#连接托管服务" class="headerlink" title="连接托管服务"></]]></summary>
-        <author>
-            <name>静觅</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome]]></title>
-        <id>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html</id>
-        <link href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html"/>
-        <updated>2026-12-18T00:12:18.000Z</updated>
-        <summary type="html"><![CDATA[这里记录每周值得分享的科技内容，周五发布。...]]></summary>
-        <author>
-            <name>阮一峰的网络日志</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Suno 音频和音色可用性检查 API]]></title>
-        <id>https://cuiqingcai.com/3563504.html</id>
-        <link href="https://cuiqingcai.com/3563504.html"/>
-        <updated>2026-12-17T19:11:44.000Z</updated>
-        <summary type="html"><![CDATA[<p><code>POST /suno/availability</code> 接受一个资源 ID。查歌曲传 <code>audio_id</code>，查音色传 <code>persona_id</code>，两者必填其一。检查同步完成，需要 API Token，目前不扣 Cr]]></summary>
         <author>
             <name>静觅</name>
         </author>
